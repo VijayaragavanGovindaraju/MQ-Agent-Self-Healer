@@ -1,0 +1,137 @@
+x-logs: &logs
+  driver: json-file
+  options: {max-size: "20m", max-file: "3", labels: mq_observability_service}
+
+services:
+  ibmmq:
+    networks: [mq-net]
+    build:
+      context: ./go-app
+      target: broker
+      args:
+        MQ_IMAGE: ${MQ_IMAGE:-icr.io/ibm-messaging/mq:latest}
+    container_name: ibmmq
+    restart: unless-stopped
+    init: true
+    mem_limit: 768m
+    healthcheck:
+      test:
+        - CMD-SHELL
+        - >-
+          /opt/mqm/bin/dspmq -m "$$MQ_QMGR_NAME" -o status | grep -q "STATUS(Running)"
+          && timeout 2 bash -c ': </dev/tcp/127.0.0.1/9443'
+      interval: 5s
+      timeout: 4s
+      start_period: 45s
+      retries: 12
+    environment:
+      LICENSE: accept
+      MQ_ENABLE_METRICS: "true"
+      MQ_LOGGING_CONSOLE_SOURCE: qmgr,web,mqsc
+      MQ_QMGR_NAME: QM1
+      MQ_QUEUE: DEV.QUEUE.1
+      MQ_APP_PASSWORD: ${MQ_APP_PASSWORD:-passw0rd}
+      MQ_ADMIN_PASSWORD: ${MQ_ADMIN_PASSWORD:-passw0rd}
+    ports: ["127.0.0.1:1414:1414", "127.0.0.1:9443:9443", "127.0.0.1:9157:9157"]
+    volumes:
+      - mqdata:/mnt/mqm
+      - ./mq-config/config.mqsc:/etc/mqm/99-custom.mqsc:ro
+    labels: {mq_observability_service: ibmmq}
+    logging: *logs
+
+  go-app:
+    networks: [mq-net]
+    build: {context: ./go-app, target: app}
+    container_name: go-mq-app
+    restart: unless-stopped
+    mem_limit: 384m
+    depends_on:
+      ibmmq:
+        condition: service_healthy
+    environment:
+      MQ_QMGR: QM1
+      MQ_QUEUE: DEV.QUEUE.1
+      MQ_USER: app
+      MQ_PASSWORD: ${MQ_APP_PASSWORD:-passw0rd}
+      MQ_INSECURE_TLS: ${MQ_INSECURE_TLS:-true}
+      MQ_CONTROL_TOKEN: ${MQ_CONTROL_TOKEN:-}
+    ports: ["127.0.0.1:8080:8080"]
+    labels: {mq_observability_service: go-app}
+    logging: *logs
+
+  prometheus:
+    networks: [mq-net]
+    image: ${PROMETHEUS_IMAGE:-prom/prometheus:latest}
+    container_name: prometheus
+    restart: unless-stopped
+    volumes:
+      - ./monitoring/prometheus.yml:/etc/prometheus/prometheus.yml:ro
+      - ./monitoring/alert_rules.yml:/etc/prometheus/alert_rules.yml:ro
+      - prometheus-data:/prometheus
+    ports: ["127.0.0.1:9091:9090"]
+
+  loki:
+    networks: [mq-net]
+    image: grafana/loki:2.9.4
+    container_name: loki
+    restart: unless-stopped
+    ports: ["127.0.0.1:3101:3100"]
+    command: -config.file=/etc/loki/local-config.yaml
+    volumes: [loki-data:/loki]
+
+  promtail:
+    networks: [mq-net]
+    image: grafana/promtail:2.9.4
+    container_name: promtail
+    restart: unless-stopped
+    volumes:
+      - ${DOCKER_CONTAINERS_DIR:-/var/lib/docker/containers}:/var/lib/docker/containers:ro
+      - ./monitoring/promtail-config.yml:/etc/promtail/config.yml:ro
+      - promtail-data:/positions
+    command: -config.file=/etc/promtail/config.yml
+    depends_on: [loki]
+
+  grafana:
+    networks: [mq-net]
+    image: ${GRAFANA_IMAGE:-grafana/grafana:latest}
+    container_name: grafana
+    restart: unless-stopped
+    environment:
+      GF_SECURITY_ADMIN_USER: ${GRAFANA_ADMIN_USER:-admin}
+      GF_SECURITY_ADMIN_PASSWORD: ${GRAFANA_ADMIN_PASSWORD:-admin}
+      GF_USERS_ALLOW_SIGN_UP: "false"
+    ports: ["127.0.0.1:3000:3000"]
+    volumes:
+      - grafana-data:/var/lib/grafana
+      - ./monitoring/grafana/provisioning/datasources:/etc/grafana/provisioning/datasources:ro
+      - ./monitoring/grafana/provisioning/dashboards:/etc/grafana/provisioning/dashboards:ro
+      - ./monitoring/grafana/dashboards:/etc/grafana/dashboards:ro
+    depends_on: [prometheus, loki]
+
+  ai-agent:
+    networks: [mq-net]
+    profiles: [autoheal]
+    build: ./ai-agent
+    restart: unless-stopped
+    depends_on: [prometheus, loki, go-app]
+    environment:
+      PROMETHEUS_URL: http://prometheus:9090
+      LOKI_URL: http://loki:3100
+      MQ_APP_URL: http://go-app:8080
+      MQ_CONTROL_TOKEN: ${MQ_CONTROL_TOKEN:-}
+      GROQ_API_KEY: ${GROQ_API_KEY:-}
+      LLM_BASE_URL: ${LLM_BASE_URL:-https://api.groq.com/openai/v1}
+      LLM_MODEL: ${LLM_MODEL:-llama-3.3-70b-versatile}
+    volumes: ["./ai-agent/reports:/reports"]
+    user: "${RUN_UID:-1000}:${RUN_GID:-1000}"
+
+volumes:
+  mqdata:
+  prometheus-data:
+  loki-data:
+  promtail-data:
+  grafana-data:
+
+networks:
+  mq-net:
+    driver: bridge

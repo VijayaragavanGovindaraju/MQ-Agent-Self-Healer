@@ -1,0 +1,23 @@
+# Secrets & Env
+.env
+*.env
+*secret*
+*key*
+
+# Python & Virtualenvs
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Runtime Locks & Temp Logs
+*.lock
+*.log
+collected_logs/
+*.zip
+
+# OS & Editor
+.DS_Store
+.vscode/
+.idea/

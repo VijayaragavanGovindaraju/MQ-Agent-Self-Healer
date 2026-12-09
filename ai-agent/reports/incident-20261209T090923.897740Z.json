@@ -1,0 +1,863 @@
+{
+  "reported_at": "2026-12-09T09:09:23.897740+00:00",
+  "severity": "critical",
+  "before": {
+    "observed_at": "2026-12-09T09:08:53.707158+00:00",
+    "metrics": {
+      "app_up": 1.0,
+      "mq_up": 1.0,
+      "probe": 1.0,
+      "depth": 5000.0,
+      "max_depth": 5000.0,
+      "backlog_delta": 992.0,
+      "backlog_floor": 1474.0,
+      "memory_ratio": 0.6449025472005209,
+      "stress": 0.0,
+      "revision": 2.0,
+      "received": 785.0,
+      "receive_rate": 36.06666666666666,
+      "consumers": 2.0,
+      "full_rate": 6.469399999999999,
+      "connection_rate": 0.0,
+      "log_error_rate": 0.0
+    },
+    "logs": [
+      {
+        "time_ns": 1796807333516639298,
+        "service": "go-app",
+        "matches": [
+          "MQRC_2053"
+        ],
+        "line": "{\"time\":\"2026-12-09T09:08:53.516495512Z\",\"level\":\"ERROR\",\"msg\":\"MQ operation failed\",\"event_type\":\"mq_operation_failed\",\"worker_id\":\"producer-8\",\"drug_id\":\"6085\",\"mqrc\":\"MQRC_2053_Q_FULL\",\"http_status\":503,\"detail\":\"{\\\"error\\\": [{\\n  \\\"msgId\\\": \\\"MQWB0055E\\\",\\n  \\\"action\\\": \\\"Check the mqweb server logs for any additional information. Rectify the problem, which might require operations to be performed on the queue manager, and resubmit the request.\\\",\\n  \\\"completionCode\\\": 2,\\n  \\\"reasonCode\\\": 2053,\\n  \\\"type\\\": \\\"rest\\\",\\n  \\\"message\\\": \\\"MQWB0055E: An internal error occurred while communicating with the queue manager. The root MQ reason code was 2053 : MQRC_Q_FULL.\\\",\\n  \\\"explanation\\\": \\\"The REST API caught an exception when communicating with the queue manager. This might indicate that there was a problem with the queue manager, or the data or a parameter that was passed was incorrect.\\\"\\n}]}\"}\n"
+      },
+      {
+        "time_ns": 1796807333516611155,
+        "service": "go-app",
+        "matches": [
+          "MQRC_2053"
+        ],
+        "line": "{\"time\":\"2026-12-09T09:08:53.516476439Z\",\"level\":\"ERROR\",\"msg\":\"MQ operation failed\",\"event_type\":\"mq_operation_failed\",\"worker_id\":\"producer-10\",\"drug_id\":\"6089\",\"mqrc\":\"MQRC_2053_Q_FULL\",\"http_status\":503,\"detail\":\"{\\\"error\\\": [{\\n  \\\"msgId\\\": \\\"MQWB0055E\\\",\\n  \\\"action\\\": \\\"Check the mqweb server logs for any additional information. Rectify the problem, which might require operations to be performed on the queue manager, and resubmit the request.\\\",\\n  \\\"completionCode\\\": 2,\\n  \\\"reasonCode\\\": 2053,\\n  \\\"type\\\": \\\"rest\\\",\\n  \\\"message\\\": \\\"MQWB0055E: An internal error occurred while communicating with the queue manager. The root MQ reason code was 2053 : MQRC_Q_FULL.\\\",\\n  \\\"explanation\\\": \\\"The REST API caught an exception when communicating with the queue manager. This might indicate that there was a problem with the queue manager, or the data or a parameter that was passed was incorrect.\\\"\\n}]}\"}\n"
+      },
+      {
+        "time_ns": 1796807333516600336,
+        "service": "go-app",
+        "matches": [
+          "MQRC_2053"
+        ],
+        "line": "{\"time\":\"2026-12-09T09:08:53.516463852Z\",\"level\":\"ERROR\",\"msg\":\"MQ operation failed\",\"event_type\":\"mq_operation_failed\",\"worker_id\":\"producer-2\",\"drug_id\":\"6087\",\"mqrc\":\"MQRC_2053_Q_FULL\",\"http_status\":503,\"detail\":\"{\\\"error\\\": [{\\n  \\\"msgId\\\": \\\"MQWB0055E\\\",\\n  \\\"action\\\": \\\"Check the mqweb server logs for any additional information. Rectify the problem, which might require operations to be performed on the queue manager, and resubmit the request.\\\",\\n  \\\"completionCode\\\": 2,\\n  \\\"reasonCode\\\": 2053,\\n  \\\"type\\\": \\\"rest\\\",\\n  \\\"message\\\": \\\"MQWB0055E: An internal error occurred while communicating with the queue manager. The root MQ reason code was 2053 : MQRC_Q_FULL.\\\",\\n  \\\"explanation\\\": \\\"The REST API caught an exception when communicating with the queue manager. This might indicate that there was a problem with the queue manager, or the data or a parameter that was passed was incorrect.\\\"\\n}]}\"}\n"
+      },
+      {
+        "time_ns": 1796807333516585037,
+        "service": "go-app",
+        "matches": [
+          "MQRC_2053"
+        ],
+        "line": "{\"time\":\"2026-12-09T09:08:53.516436518Z\",\"level\":\"ERROR\",\"msg\":\"MQ operation failed\",\"event_type\":\"mq_operation_failed\",\"worker_id\":\"producer-3\",\"drug_id\":\"6088\",\"mqrc\":\"MQRC_2053_Q_FULL\",\"http_status\":503,\"detail\":\"{\\\"error\\\": [{\\n  \\\"msgId\\\": \\\"MQWB0055E\\\",\\n  \\\"action\\\": \\\"Check the mqweb server logs for any additional information. Rectify the problem, which might require operations to be performed on the queue manager, and resubmit the request.\\\",\\n  \\\"completionCode\\\": 2,\\n  \\\"reasonCode\\\": 2053,\\n  \\\"type\\\": \\\"rest\\\",\\n  \\\"message\\\": \\\"MQWB0055E: An internal error occurred while communicating with the queue manager. The root MQ reason code was 2053 : MQRC_Q_FULL.\\\",\\n  \\\"explanation\\\": \\\"The REST API caught an exception when communicating with the queue manager. This might indicate that there was a problem with the queue manager, or the data or a parameter that was passed was incorrect.\\\"\\n}]}\"}\n"
+      },
+      {
+        "time_ns": 1796807333516533415,
+        "service": "go-app",
+        "matches": [
+          "MQRC_2053"
+        ],
+        "line": "{\"time\":\"2026-12-09T09:08:53.516390294Z\",\"level\":\"ERROR\",\"msg\":\"MQ operation failed\",\"event_type\":\"mq_operation_failed\",\"worker_id\":\"producer-5\",\"drug_id\":\"6086\",\"mqrc\":\"MQRC_2053_Q_FULL\",\"http_status\":503,\"detail\":\"{\\\"error\\\": [{\\n  \\\"msgId\\\": \\\"MQWB0055E\\\",\\n  \\\"action\\\": \\\"Check the mqweb server logs for any additional information. Rectify the problem, which might require operations to be performed on the queue manager, and resubmit the request.\\\",\\n  \\\"completionCode\\\": 2,\\n  \\\"reasonCode\\\": 2053,\\n  \\\"type\\\": \\\"rest\\\",\\n  \\\"message\\\": \\\"MQWB0055E: An internal error occurred while communicating with the queue manager. The root MQ reason code was 2053 : MQRC_Q_FULL.\\\",\\n  \\\"explanation\\\": \\\"The REST API caught an exception when communicating with the queue manager. This might indicate that there was a problem with the queue manager, or the data or a parameter that was passed was incorrect.\\\"\\n}]}\"}\n"
+      },
+      {
+        "time_ns": 1796807333514687907,
+        "service": "go-app",
+        "matches": [
+          "MQRC_2053"
+        ],
+        "line": "{\"time\":\"2026-12-09T09:08:53.514561292Z\",\"level\":\"ERROR\",\"msg\":\"MQ operation failed\",\"event_type\":\"mq_operation_failed\",\"worker_id\":\"producer-1\",\"drug_id\":\"6084\",\"mqrc\":\"MQRC_2053_Q_FULL\",\"http_status\":503,\"detail\":\"{\\\"error\\\": [{\\n  \\\"msgId\\\": \\\"MQWB0055E\\\",\\n  \\\"action\\\": \\\"Check the mqweb server logs for any additional information. Rectify the problem, which might require operations to be performed on the queue manager, and resubmit the request.\\\",\\n  \\\"completionCode\\\": 2,\\n  \\\"reasonCode\\\": 2053,\\n  \\\"type\\\": \\\"rest\\\",\\n  \\\"message\\\": \\\"MQWB0055E: An internal error occurred while communicating with the queue manager. The root MQ reason code was 2053 : MQRC_Q_FULL.\\\",\\n  \\\"explanation\\\": \\\"The REST API caught an exception when communicating with the queue manager. This might indicate that there was a problem with the queue manager, or the data or a parameter that was passed was incorrect.\\\"\\n}]}\"}\n"
+      },
+      {
+        "time_ns": 1796807333514663021,
+        "service": "go-app",
+        "matches": [
+          "MQRC_2053"
+        ],
+        "line": "{\"time\":\"2026-12-09T09:08:53.514272294Z\",\"level\":\"ERROR\",\"msg\":\"MQ operation failed\",\"event_type\":\"mq_operation_failed\",\"worker_id\":\"producer-9\",\"drug_id\":\"6083\",\"mqrc\":\"MQRC_2053_Q_FULL\",\"http_status\":503,\"detail\":\"{\\\"error\\\": [{\\n  \\\"msgId\\\": \\\"MQWB0055E\\\",\\n  \\\"action\\\": \\\"Check the mqweb server logs for any additional information. Rectify the problem, which might require operations to be performed on the queue manager, and resubmit the request.\\\",\\n  \\\"completionCode\\\": 2,\\n  \\\"reasonCode\\\": 2053,\\n  \\\"type\\\": \\\"rest\\\",\\n  \\\"message\\\": \\\"MQWB0055E: An internal error occurred while communicating with the queue manager. The root MQ reason code was 2053 : MQRC_Q_FULL.\\\",\\n  \\\"explanation\\\": \\\"The REST API caught an exception when communicating with the queue manager. This might indicate that there was a problem with the queue manager, or the data or a parameter that was passed was incorrect.\\\"\\n}]}\"}\n"
+      },
+      {
+        "time_ns": 1796807333514599859,
+        "service": "go-app",
+        "matches": [
+          "MQRC_2053"
+        ],
+        "line": "{\"time\":\"2026-12-09T09:08:53.514149406Z\",\"level\":\"ERROR\",\"msg\":\"MQ operation failed\",\"event_type\":\"mq_operation_failed\",\"worker_id\":\"producer-14\",\"drug_id\":\"6081\",\"mqrc\":\"MQRC_2053_Q_FULL\",\"http_status\":503,\"detail\":\"{\\\"error\\\": [{\\n  \\\"msgId\\\": \\\"MQWB0055E\\\",\\n  \\\"action\\\": \\\"Check the mqweb server logs for any additional information. Rectify the problem, which might require operations to be performed on the queue manager, and resubmit the request.\\\",\\n  \\\"completionCode\\\": 2,\\n  \\\"reasonCode\\\": 2053,\\n  \\\"type\\\": \\\"rest\\\",\\n  \\\"message\\\": \\\"MQWB0055E: An internal error occurred while communicating with the queue manager. The root MQ reason code was 2053 : MQRC_Q_FULL.\\\",\\n  \\\"explanation\\\": \\\"The REST API caught an exception when communicating with the queue manager. This might indicate that there was a problem with the queue manager, or the data or a parameter that was passed was incorrect.\\\"\\n}]}\"}\n"
+      },
+      {
+        "time_ns": 1796807333514090567,
+        "service": "go-app",
+        "matches": [
+          "MQRC_2053"
+        ],
+        "line": "{\"time\":\"2026-12-09T09:08:53.513856404Z\",\"level\":\"ERROR\",\"msg\":\"MQ operation failed\",\"event_type\":\"mq_operation_failed\",\"worker_id\":\"producer-13\",\"drug_id\":\"6080\",\"mqrc\":\"MQRC_2053_Q_FULL\",\"http_status\":503,\"detail\":\"{\\\"error\\\": [{\\n  \\\"msgId\\\": \\\"MQWB0055E\\\",\\n  \\\"action\\\": \\\"Check the mqweb server logs for any additional information. Rectify the problem, which might require operations to be performed on the queue manager, and resubmit the request.\\\",\\n  \\\"completionCode\\\": 2,\\n  \\\"reasonCode\\\": 2053,\\n  \\\"type\\\": \\\"rest\\\",\\n  \\\"message\\\": \\\"MQWB0055E: An internal error occurred while communicating with the queue manager. The root MQ reason code was 2053 : MQRC_Q_FULL.\\\",\\n  \\\"explanation\\\": \\\"The REST API caught an exception when communicating with the queue manager. This might indicate that there was a problem with the queue manager, or the data or a parameter that was passed was incorrect.\\\"\\n}]}\"}\n"
+      },
+      {
+        "time_ns": 1796807333500791083,
+        "service": "go-app",
+        "matches": [
+          "MQRC_2053"
+        ],
+        "line": "{\"time\":\"2026-12-09T09:08:53.500547236Z\",\"level\":\"ERROR\",\"msg\":\"MQ operation failed\",\"event_type\":\"mq_operation_failed\",\"worker_id\":\"producer-6\",\"drug_id\":\"6078\",\"mqrc\":\"MQRC_2053_Q_FULL\",\"http_status\":503,\"detail\":\"{\\\"error\\\": [{\\n  \\\"msgId\\\": \\\"MQWB0055E\\\",\\n  \\\"action\\\": \\\"Check the mqweb server logs for any additional information. Rectify the problem, which might require operations to be performed on the queue manager, and resubmit the request.\\\",\\n  \\\"completionCode\\\": 2,\\n  \\\"reasonCode\\\": 2053,\\n  \\\"type\\\": \\\"rest\\\",\\n  \\\"message\\\": \\\"MQWB0055E: An internal error occurred while communicating with the queue manager. The root MQ reason code was 2053 : MQRC_Q_FULL.\\\",\\n  \\\"explanation\\\": \\\"The REST API caught an exception when communicating with the queue manager. This might indicate that there was a problem with the queue manager, or the data or a parameter that was passed was incorrect.\\\"\\n}]}\"}\n"
+      },
+      {
+        "time_ns": 1796807333463672759,
+        "service": "go-app",
+        "matches": [
+          "MQRC_2053"
+        ],
+        "line": "{\"time\":\"2026-12-09T09:08:53.463414562Z\",\"level\":\"ERROR\",\"msg\":\"MQ operation failed\",\"event_type\":\"mq_operation_failed\",\"worker_id\":\"producer-16\",\"drug_id\":\"6077\",\"mqrc\":\"MQRC_2053_Q_FULL\",\"http_status\":503,\"detail\":\"{\\\"error\\\": [{\\n  \\\"msgId\\\": \\\"MQWB0055E\\\",\\n  \\\"action\\\": \\\"Check the mqweb server logs for any additional information. Rectify the problem, which might require operations to be performed on the queue manager, and resubmit the request.\\\",\\n  \\\"completionCode\\\": 2,\\n  \\\"reasonCode\\\": 2053,\\n  \\\"type\\\": \\\"rest\\\",\\n  \\\"message\\\": \\\"MQWB0055E: An internal error occurred while communicating with the queue manager. The root MQ reason code was 2053 : MQRC_Q_FULL.\\\",\\n  \\\"explanation\\\": \\\"The REST API caught an exception when communicating with the queue manager. This might indicate that there was a problem with the queue manager, or the data or a parameter that was passed was incorrect.\\\"\\n}]}\"}\n"
+      },
+      {
+        "time_ns": 1796807333220255852,
+        "service": "go-app",
+        "matches": [
+          "MQRC_2053"
+        ],
+        "line": "{\"time\":\"2026-12-09T09:08:53.220013347Z\",\"level\":\"ERROR\",\"msg\":\"MQ operation failed\",\"event_type\":\"mq_operation_failed\",\"worker_id\":\"producer-12\",\"drug_id\":\"6067\",\"mqrc\":\"MQRC_2053_Q_FULL\",\"http_status\":503,\"detail\":\"{\\\"error\\\": [{\\n  \\\"msgId\\\": \\\"MQWB0055E\\\",\\n  \\\"action\\\": \\\"Check the mqweb server logs for any additional information. Rectify the problem, which might require operations to be performed on the queue manager, and resubmit the request.\\\",\\n  \\\"completionCode\\\": 2,\\n  \\\"reasonCode\\\": 2053,\\n  \\\"type\\\": \\\"rest\\\",\\n  \\\"message\\\": \\\"MQWB0055E: An internal error occurred while communicating with the queue manager. The root MQ reason code was 2053 : MQRC_Q_FULL.\\\",\\n  \\\"explanation\\\": \\\"The REST API caught an exception when communicating with the queue manager. This might indicate that there was a problem with the queue manager, or the data or a parameter that was passed was incorrect.\\\"\\n}]}\"}\n"
+      },
+      {
+        "time_ns": 1796807333059482239,
+        "service": "go-app",
+        "matches": [
+          "MQRC_2053"
+        ],
+        "line": "{\"time\":\"2026-12-09T09:08:53.059391433Z\",\"level\":\"ERROR\",\"msg\":\"MQ operation failed\",\"event_type\":\"mq_operation_failed\",\"worker_id\":\"producer-4\",\"drug_id\":\"6061\",\"mqrc\":\"MQRC_2053_Q_FULL\",\"http_status\":503,\"detail\":\"{\\\"error\\\": [{\\n  \\\"msgId\\\": \\\"MQWB0055E\\\",\\n  \\\"action\\\": \\\"Check the mqweb server logs for any additional information. Rectify the problem, which might require operations to be performed on the queue manager, and resubmit the request.\\\",\\n  \\\"completionCode\\\": 2,\\n  \\\"reasonCode\\\": 2053,\\n  \\\"type\\\": \\\"rest\\\",\\n  \\\"message\\\": \\\"MQWB0055E: An internal error occurred while communicating with the queue manager. The root MQ reason code was 2053 : MQRC_Q_FULL.\\\",\\n  \\\"explanation\\\": \\\"The REST API caught an exception when communicating with the queue manager. This might indicate that there was a problem with the queue manager, or the data or a parameter that was passed was incorrect.\\\"\\n}]}\"}\n"
+      },
+      {
+        "time_ns": 1796807333059343389,
+        "service": "go-app",
+        "matches": [
+          "MQRC_2053"
+        ],
+        "line": "{\"time\":\"2026-12-09T09:08:53.059151971Z\",\"level\":\"ERROR\",\"msg\":\"MQ operation failed\",\"event_type\":\"mq_operation_failed\",\"worker_id\":\"producer-11\",\"drug_id\":\"6060\",\"mqrc\":\"MQRC_2053_Q_FULL\",\"http_status\":503,\"detail\":\"{\\\"error\\\": [{\\n  \\\"msgId\\\": \\\"MQWB0055E\\\",\\n  \\\"action\\\": \\\"Check the mqweb server logs for any additional information. Rectify the problem, which might require operations to be performed on the queue manager, and resubmit the request.\\\",\\n  \\\"completionCode\\\": 2,\\n  \\\"reasonCode\\\": 2053,\\n  \\\"type\\\": \\\"rest\\\",\\n  \\\"message\\\": \\\"MQWB0055E: An internal error occurred while communicating with the queue manager. The root MQ reason code was 2053 : MQRC_Q_FULL.\\\",\\n  \\\"explanation\\\": \\\"The REST API caught an exception when communicating with the queue manager. This might indicate that there was a problem with the queue manager, or the data or a parameter that was passed was incorrect.\\\"\\n}]}\"}\n"
+      },
+      {
+        "time_ns": 1796807333007995436,
+        "service": "go-app",
+        "matches": [
+          "MQRC_2053"
+        ],
+        "line": "{\"time\":\"2026-12-09T09:08:53.007924449Z\",\"level\":\"ERROR\",\"msg\":\"MQ operation failed\",\"event_type\":\"mq_operation_failed\",\"worker_id\":\"producer-15\",\"drug_id\":\"6057\",\"mqrc\":\"MQRC_2053_Q_FULL\",\"http_status\":503,\"detail\":\"{\\\"error\\\": [{\\n  \\\"msgId\\\": \\\"MQWB0055E\\\",\\n  \\\"action\\\": \\\"Check the mqweb server logs for any additional information. Rectify the problem, which might require operations to be performed on the queue manager, and resubmit the request.\\\",\\n  \\\"completionCode\\\": 2,\\n  \\\"reasonCode\\\": 2053,\\n  \\\"type\\\": \\\"rest\\\",\\n  \\\"message\\\": \\\"MQWB0055E: An internal error occurred while communicating with the queue manager. The root MQ reason code was 2053 : MQRC_Q_FULL.\\\",\\n  \\\"explanation\\\": \\\"The REST API caught an exception when communicating with the queue manager. This might indicate that there was a problem with the queue manager, or the data or a parameter that was passed was incorrect.\\\"\\n}]}\"}\n"
+      },
+      {
+        "time_ns": 1796807333007849257,
+        "service": "go-app",
+        "matches": [
+          "MQRC_2053"
+        ],
+        "line": "{\"time\":\"2026-12-09T09:08:53.007748124Z\",\"level\":\"ERROR\",\"msg\":\"MQ operation failed\",\"event_type\":\"mq_operation_failed\",\"worker_id\":\"producer-7\",\"drug_id\":\"6056\",\"mqrc\":\"MQRC_2053_Q_FULL\",\"http_status\":503,\"detail\":\"{\\\"error\\\": [{\\n  \\\"msgId\\\": \\\"MQWB0055E\\\",\\n  \\\"action\\\": \\\"Check the mqweb server logs for any additional information. Rectify the problem, which might require operations to be performed on the queue manager, and resubmit the request.\\\",\\n  \\\"completionCode\\\": 2,\\n  \\\"reasonCode\\\": 2053,\\n  \\\"type\\\": \\\"rest\\\",\\n  \\\"message\\\": \\\"MQWB0055E: An internal error occurred while communicating with the queue manager. The root MQ reason code was 2053 : MQRC_Q_FULL.\\\",\\n  \\\"explanation\\\": \\\"The REST API caught an exception when communicating with the queue manager. This might indicate that there was a problem with the queue manager, or the data or a parameter that was passed was incorrect.\\\"\\n}]}\"}\n"
+      },
+      {
+        "time_ns": 1796807333007632193,
+        "service": "go-app",
+        "matches": [
+          "MQRC_2053"
+        ],
+        "line": "{\"time\":\"2026-12-09T09:08:53.007449037Z\",\"level\":\"ERROR\",\"msg\":\"MQ operation failed\",\"event_type\":\"mq_operation_failed\",\"worker_id\":\"producer-1\",\"drug_id\":\"6054\",\"mqrc\":\"MQRC_2053_Q_FULL\",\"http_status\":503,\"detail\":\"{\\\"error\\\": [{\\n  \\\"msgId\\\": \\\"MQWB0055E\\\",\\n  \\\"action\\\": \\\"Check the mqweb server logs for any additional information. Rectify the problem, which might require operations to be performed on the queue manager, and resubmit the request.\\\",\\n  \\\"completionCode\\\": 2,\\n  \\\"reasonCode\\\": 2053,\\n  \\\"type\\\": \\\"rest\\\",\\n  \\\"message\\\": \\\"MQWB0055E: An internal error occurred while communicating with the queue manager. The root MQ reason code was 2053 : MQRC_Q_FULL.\\\",\\n  \\\"explanation\\\": \\\"The REST API caught an exception when communicating with the queue manager. This might indicate that there was a problem with the queue manager, or the data or a parameter that was passed was incorrect.\\\"\\n}]}\"}\n"
+      },
+      {
+        "time_ns": 1796807333007609624,
+        "service": "go-app",
+        "matches": [
+          "MQRC_2053"
+        ],
+        "line": "{\"time\":\"2026-12-09T09:08:53.007440493Z\",\"level\":\"ERROR\",\"msg\":\"MQ operation failed\",\"event_type\":\"mq_operation_failed\",\"worker_id\":\"producer-9\",\"drug_id\":\"6055\",\"mqrc\":\"MQRC_2053_Q_FULL\",\"http_status\":503,\"detail\":\"{\\\"error\\\": [{\\n  \\\"msgId\\\": \\\"MQWB0055E\\\",\\n  \\\"action\\\": \\\"Check the mqweb server logs for any additional information. Rectify the problem, which might require operations to be performed on the queue manager, and resubmit the request.\\\",\\n  \\\"completionCode\\\": 2,\\n  \\\"reasonCode\\\": 2053,\\n  \\\"type\\\": \\\"rest\\\",\\n  \\\"message\\\": \\\"MQWB0055E: An internal error occurred while communicating with the queue manager. The root MQ reason code was 2053 : MQRC_Q_FULL.\\\",\\n  \\\"explanation\\\": \\\"The REST API caught an exception when communicating with the queue manager. This might indicate that there was a problem with the queue manager, or the data or a parameter that was passed was incorrect.\\\"\\n}]}\"}\n"
+      },
+      {
+        "time_ns": 1796807333007546462,
+        "service": "go-app",
+        "matches": [
+          "MQRC_2053"
+        ],
+        "line": "{\"time\":\"2026-12-09T09:08:53.007394222Z\",\"level\":\"ERROR\",\"msg\":\"MQ operation failed\",\"event_type\":\"mq_operation_failed\",\"worker_id\":\"producer-14\",\"drug_id\":\"6053\",\"mqrc\":\"MQRC_2053_Q_FULL\",\"http_status\":503,\"detail\":\"{\\\"error\\\": [{\\n  \\\"msgId\\\": \\\"MQWB0055E\\\",\\n  \\\"action\\\": \\\"Check the mqweb server logs for any additional information. Rectify the problem, which might require operations to be performed on the queue manager, and resubmit the request.\\\",\\n  \\\"completionCode\\\": 2,\\n  \\\"reasonCode\\\": 2053,\\n  \\\"type\\\": \\\"rest\\\",\\n  \\\"message\\\": \\\"MQWB0055E: An internal error occurred while communicating with the queue manager. The root MQ reason code was 2053 : MQRC_Q_FULL.\\\",\\n  \\\"explanation\\\": \\\"The REST API caught an exception when communicating with the queue manager. This might indicate that there was a problem with the queue manager, or the data or a parameter that was passed was incorrect.\\\"\\n}]}\"}\n"
+      },
+      {
+        "time_ns": 1796807333006932509,
+        "service": "go-app",
+        "matches": [
+          "MQRC_2053"
+        ],
+        "line": "{\"time\":\"2026-12-09T09:08:53.006759638Z\",\"level\":\"ERROR\",\"msg\":\"MQ operation failed\",\"event_type\":\"mq_operation_failed\",\"worker_id\":\"producer-13\",\"drug_id\":\"6050\",\"mqrc\":\"MQRC_2053_Q_FULL\",\"http_status\":503,\"detail\":\"{\\\"error\\\": [{\\n  \\\"msgId\\\": \\\"MQWB0055E\\\",\\n  \\\"action\\\": \\\"Check the mqweb server logs for any additional information. Rectify the problem, which might require operations to be performed on the queue manager, and resubmit the request.\\\",\\n  \\\"completionCode\\\": 2,\\n  \\\"reasonCode\\\": 2053,\\n  \\\"type\\\": \\\"rest\\\",\\n  \\\"message\\\": \\\"MQWB0055E: An internal error occurred while communicating with the queue manager. The root MQ reason code was 2053 : MQRC_Q_FULL.\\\",\\n  \\\"explanation\\\": \\\"The REST API caught an exception when communicating with the queue manager. This might indicate that there was a problem with the queue manager, or the data or a parameter that was passed was incorrect.\\\"\\n}]}\"}\n"
+      },
+      {
+        "time_ns": 1796807332957287949,
+        "service": "go-app",
+        "matches": [
+          "MQRC_2053"
+        ],
+        "line": "{\"time\":\"2026-12-09T09:08:52.957182154Z\",\"level\":\"ERROR\",\"msg\":\"MQ operation failed\",\"event_type\":\"mq_operation_failed\",\"worker_id\":\"producer-16\",\"drug_id\":\"6049\",\"mqrc\":\"MQRC_2053_Q_FULL\",\"http_status\":503,\"detail\":\"{\\\"error\\\": [{\\n  \\\"msgId\\\": \\\"MQWB0055E\\\",\\n  \\\"action\\\": \\\"Check the mqweb server logs for any additional information. Rectify the problem, which might require operations to be performed on the queue manager, and resubmit the request.\\\",\\n  \\\"completionCode\\\": 2,\\n  \\\"reasonCode\\\": 2053,\\n  \\\"type\\\": \\\"rest\\\",\\n  \\\"message\\\": \\\"MQWB0055E: An internal error occurred while communicating with the queue manager. The root MQ reason code was 2053 : MQRC_Q_FULL.\\\",\\n  \\\"explanation\\\": \\\"The REST API caught an exception when communicating with the queue manager. This might indicate that there was a problem with the queue manager, or the data or a parameter that was passed was incorrect.\\\"\\n}]}\"}\n"
+      },
+      {
+        "time_ns": 1796807332956590271,
+        "service": "go-app",
+        "matches": [
+          "MQRC_2053"
+        ],
+        "line": "{\"time\":\"2026-12-09T09:08:52.956510346Z\",\"level\":\"ERROR\",\"msg\":\"MQ operation failed\",\"event_type\":\"mq_operation_failed\",\"worker_id\":\"producer-10\",\"drug_id\":\"6048\",\"mqrc\":\"MQRC_2053_Q_FULL\",\"http_status\":503,\"detail\":\"{\\\"error\\\": [{\\n  \\\"msgId\\\": \\\"MQWB0055E\\\",\\n  \\\"action\\\": \\\"Check the mqweb server logs for any additional information. Rectify the problem, which might require operations to be performed on the queue manager, and resubmit the request.\\\",\\n  \\\"completionCode\\\": 2,\\n  \\\"reasonCode\\\": 2053,\\n  \\\"type\\\": \\\"rest\\\",\\n  \\\"message\\\": \\\"MQWB0055E: An internal error occurred while communicating with the queue manager. The root MQ reason code was 2053 : MQRC_Q_FULL.\\\",\\n  \\\"explanation\\\": \\\"The REST API caught an exception when communicating with the queue manager. This might indicate that there was a problem with the queue manager, or the data or a parameter that was passed was incorrect.\\\"\\n}]}\"}\n"
+      },
+      {
+        "time_ns": 1796807332956568590,
+        "service": "go-app",
+        "matches": [
+          "MQRC_2053"
+        ],
+        "line": "{\"time\":\"2026-12-09T09:08:52.956458913Z\",\"level\":\"ERROR\",\"msg\":\"MQ operation failed\",\"event_type\":\"mq_operation_failed\",\"worker_id\":\"producer-2\",\"drug_id\":\"6045\",\"mqrc\":\"MQRC_2053_Q_FULL\",\"http_status\":503,\"detail\":\"{\\\"error\\\": [{\\n  \\\"msgId\\\": \\\"MQWB0055E\\\",\\n  \\\"action\\\": \\\"Check the mqweb server logs for any additional information. Rectify the problem, which might require operations to be performed on the queue manager, and resubmit the request.\\\",\\n  \\\"completionCode\\\": 2,\\n  \\\"reasonCode\\\": 2053,\\n  \\\"type\\\": \\\"rest\\\",\\n  \\\"message\\\": \\\"MQWB0055E: An internal error occurred while communicating with the queue manager. The root MQ reason code was 2053 : MQRC_Q_FULL.\\\",\\n  \\\"explanation\\\": \\\"The REST API caught an exception when communicating with the queue manager. This might indicate that there was a problem with the queue manager, or the data or a parameter that was passed was incorrect.\\\"\\n}]}\"}\n"
+      },
+      {
+        "time_ns": 1796807332956479286,
+        "service": "go-app",
+        "matches": [
+          "MQRC_2053"
+        ],
+        "line": "{\"time\":\"2026-12-09T09:08:52.956353305Z\",\"level\":\"ERROR\",\"msg\":\"MQ operation failed\",\"event_type\":\"mq_operation_failed\",\"worker_id\":\"producer-5\",\"drug_id\":\"6047\",\"mqrc\":\"MQRC_2053_Q_FULL\",\"http_status\":503,\"detail\":\"{\\\"error\\\": [{\\n  \\\"msgId\\\": \\\"MQWB0055E\\\",\\n  \\\"action\\\": \\\"Check the mqweb server logs for any additional information. Rectify the problem, which might require operations to be performed on the queue manager, and resubmit the request.\\\",\\n  \\\"completionCode\\\": 2,\\n  \\\"reasonCode\\\": 2053,\\n  \\\"type\\\": \\\"rest\\\",\\n  \\\"message\\\": \\\"MQWB0055E: An internal error occurred while communicating with the queue manager. The root MQ reason code was 2053 : MQRC_Q_FULL.\\\",\\n  \\\"explanation\\\": \\\"The REST API caught an exception when communicating with the queue manager. This might indicate that there was a problem with the queue manager, or the data or a parameter that was passed was incorrect.\\\"\\n}]}\"}\n"
+      },
+      {
+        "time_ns": 1796807332956053014,
+        "service": "go-app",
+        "matches": [
+          "MQRC_2053"
+        ],
+        "line": "{\"time\":\"2026-12-09T09:08:52.955951726Z\",\"level\":\"ERROR\",\"msg\":\"MQ operation failed\",\"event_type\":\"mq_operation_failed\",\"worker_id\":\"producer-3\",\"drug_id\":\"6046\",\"mqrc\":\"MQRC_2053_Q_FULL\",\"http_status\":503,\"detail\":\"{\\\"error\\\": [{\\n  \\\"msgId\\\": \\\"MQWB0055E\\\",\\n  \\\"action\\\": \\\"Check the mqweb server logs for any additional information. Rectify the problem, which might require operations to be performed on the queue manager, and resubmit the request.\\\",\\n  \\\"completionCode\\\": 2,\\n  \\\"reasonCode\\\": 2053,\\n  \\\"type\\\": \\\"rest\\\",\\n  \\\"message\\\": \\\"MQWB0055E: An internal error occurred while communicating with the queue manager. The root MQ reason code was 2053 : MQRC_Q_FULL.\\\",\\n  \\\"explanation\\\": \\\"The REST API caught an exception when communicating with the queue manager. This might indicate that there was a problem with the queue manager, or the data or a parameter that was passed was incorrect.\\\"\\n}]}\"}\n"
+      },
+      {
+        "time_ns": 1796807332955462182,
+        "service": "go-app",
+        "matches": [
+          "MQRC_2053"
+        ],
+        "line": "{\"time\":\"2026-12-09T09:08:52.95530361Z\",\"level\":\"ERROR\",\"msg\":\"MQ operation failed\",\"event_type\":\"mq_operation_failed\",\"worker_id\":\"producer-8\",\"drug_id\":\"6042\",\"mqrc\":\"MQRC_2053_Q_FULL\",\"http_status\":503,\"detail\":\"{\\\"error\\\": [{\\n  \\\"msgId\\\": \\\"MQWB0055E\\\",\\n  \\\"action\\\": \\\"Check the mqweb server logs for any additional information. Rectify the problem, which might require operations to be performed on the queue manager, and resubmit the request.\\\",\\n  \\\"completionCode\\\": 2,\\n  \\\"reasonCode\\\": 2053,\\n  \\\"type\\\": \\\"rest\\\",\\n  \\\"message\\\": \\\"MQWB0055E: An internal error occurred while communicating with the queue manager. The root MQ reason code was 2053 : MQRC_Q_FULL.\\\",\\n  \\\"explanation\\\": \\\"The REST API caught an exception when communicating with the queue manager. This might indicate that there was a problem with the queue manager, or the data or a parameter that was passed was incorrect.\\\"\\n}]}\"}\n"
+      },
+      {
+        "time_ns": 1796807332551286743,
+        "service": "go-app",
+        "matches": [
+          "MQRC_2053"
+        ],
+        "line": "{\"time\":\"2026-12-09T09:08:52.551004195Z\",\"level\":\"ERROR\",\"msg\":\"MQ operation failed\",\"event_type\":\"mq_operation_failed\",\"worker_id\":\"producer-12\",\"drug_id\":\"6027\",\"mqrc\":\"MQRC_2053_Q_FULL\",\"http_status\":503,\"detail\":\"{\\\"error\\\": [{\\n  \\\"msgId\\\": \\\"MQWB0055E\\\",\\n  \\\"action\\\": \\\"Check the mqweb server logs for any additional information. Rectify the problem, which might require operations to be performed on the queue manager, and resubmit the request.\\\",\\n  \\\"completionCode\\\": 2,\\n  \\\"reasonCode\\\": 2053,\\n  \\\"type\\\": \\\"rest\\\",\\n  \\\"message\\\": \\\"MQWB0055E: An internal error occurred while communicating with the queue manager. The root MQ reason code was 2053 : MQRC_Q_FULL.\\\",\\n  \\\"explanation\\\": \\\"The REST API caught an exception when communicating with the queue manager. This might indicate that there was a problem with the queue manager, or the data or a parameter that was passed was incorrect.\\\"\\n}]}\"}\n"
+      },
+      {
+        "time_ns": 1796807332551174922,
+        "service": "go-app",
+        "matches": [
+          "MQRC_2053"
+        ],
+        "line": "{\"time\":\"2026-12-09T09:08:52.551003159Z\",\"level\":\"ERROR\",\"msg\":\"MQ operation failed\",\"event_type\":\"mq_operation_failed\",\"worker_id\":\"producer-6\",\"drug_id\":\"6026\",\"mqrc\":\"MQRC_2053_Q_FULL\",\"http_status\":503,\"detail\":\"{\\\"error\\\": [{\\n  \\\"msgId\\\": \\\"MQWB0055E\\\",\\n  \\\"action\\\": \\\"Check the mqweb server logs for any additional information. Rectify the problem, which might require operations to be performed on the queue manager, and resubmit the request.\\\",\\n  \\\"completionCode\\\": 2,\\n  \\\"reasonCode\\\": 2053,\\n  \\\"type\\\": \\\"rest\\\",\\n  \\\"message\\\": \\\"MQWB0055E: An internal error occurred while communicating with the queue manager. The root MQ reason code was 2053 : MQRC_Q_FULL.\\\",\\n  \\\"explanation\\\": \\\"The REST API caught an exception when communicating with the queue manager. This might indicate that there was a problem with the queue manager, or the data or a parameter that was passed was incorrect.\\\"\\n}]}\"}\n"
+      },
+      {
+        "time_ns": 1796807332450152230,
+        "service": "go-app",
+        "matches": [
+          "MQRC_2053"
+        ],
+        "line": "{\"time\":\"2026-12-09T09:08:52.450047978Z\",\"level\":\"ERROR\",\"msg\":\"MQ operation failed\",\"event_type\":\"mq_operation_failed\",\"worker_id\":\"producer-1\",\"drug_id\":\"6023\",\"mqrc\":\"MQRC_2053_Q_FULL\",\"http_status\":503,\"detail\":\"{\\\"error\\\": [{\\n  \\\"msgId\\\": \\\"MQWB0055E\\\",\\n  \\\"action\\\": \\\"Check the mqweb server logs for any additional information. Rectify the problem, which might require operations to be performed on the queue manager, and resubmit the request.\\\",\\n  \\\"completionCode\\\": 2,\\n  \\\"reasonCode\\\": 2053,\\n  \\\"type\\\": \\\"rest\\\",\\n  \\\"message\\\": \\\"MQWB0055E: An internal error occurred while communicating with the queue manager. The root MQ reason code was 2053 : MQRC_Q_FULL.\\\",\\n  \\\"explanation\\\": \\\"The REST API caught an exception when communicating with the queue manager. This might indicate that there was a problem with the queue manager, or the data or a parameter that was passed was incorrect.\\\"\\n}]}\"}\n"
+      },
+      {
+        "time_ns": 1796807332449758618,
+        "service": "go-app",
+        "matches": [
+          "MQRC_2053"
+        ],
+        "line": "{\"time\":\"2026-12-09T09:08:52.449655632Z\",\"level\":\"ERROR\",\"msg\":\"MQ operation failed\",\"event_type\":\"mq_operation_failed\",\"worker_id\":\"producer-4\",\"drug_id\":\"6022\",\"mqrc\":\"MQRC_2053_Q_FULL\",\"http_status\":503,\"detail\":\"{\\\"error\\\": [{\\n  \\\"msgId\\\": \\\"MQWB0055E\\\",\\n  \\\"action\\\": \\\"Check the mqweb server logs for any additional information. Rectify the problem, which might require operations to be performed on the queue manager, and resubmit the request.\\\",\\n  \\\"completionCode\\\": 2,\\n  \\\"reasonCode\\\": 2053,\\n  \\\"type\\\": \\\"rest\\\",\\n  \\\"message\\\": \\\"MQWB0055E: An internal error occurred while communicating with the queue manager. The root MQ reason code was 2053 : MQRC_Q_FULL.\\\",\\n  \\\"explanation\\\": \\\"The REST API caught an exception when communicating with the queue manager. This might indicate that there was a problem with the queue manager, or the data or a parameter that was passed was incorrect.\\\"\\n}]}\"}\n"
+      },
+      {
+        "time_ns": 1796807332449654745,
+        "service": "go-app",
+        "matches": [
+          "MQRC_2053"
+        ],
+        "line": "{\"time\":\"2026-12-09T09:08:52.449491413Z\",\"level\":\"ERROR\",\"msg\":\"MQ operation failed\",\"event_type\":\"mq_operation_failed\",\"worker_id\":\"producer-9\",\"drug_id\":\"6020\",\"mqrc\":\"MQRC_2053_Q_FULL\",\"http_status\":503,\"detail\":\"{\\\"error\\\": [{\\n  \\\"msgId\\\": \\\"MQWB0055E\\\",\\n  \\\"action\\\": \\\"Check the mqweb server logs for any additional information. Rectify the problem, which might require operations to be performed on the queue manager, and resubmit the request.\\\",\\n  \\\"completionCode\\\": 2,\\n  \\\"reasonCode\\\": 2053,\\n  \\\"type\\\": \\\"rest\\\",\\n  \\\"message\\\": \\\"MQWB0055E: An internal error occurred while communicating with the queue manager. The root MQ reason code was 2053 : MQRC_Q_FULL.\\\",\\n  \\\"explanation\\\": \\\"The REST API caught an exception when communicating with the queue manager. This might indicate that there was a problem with the queue manager, or the data or a parameter that was passed was incorrect.\\\"\\n}]}\"}\n"
+      },
+      {
+        "time_ns": 1796807332449603717,
+        "service": "go-app",
+        "matches": [
+          "MQRC_2053"
+        ],
+        "line": "{\"time\":\"2026-12-09T09:08:52.449469384Z\",\"level\":\"ERROR\",\"msg\":\"MQ operation failed\",\"event_type\":\"mq_operation_failed\",\"worker_id\":\"producer-14\",\"drug_id\":\"6021\",\"mqrc\":\"MQRC_2053_Q_FULL\",\"http_status\":503,\"detail\":\"{\\\"error\\\": [{\\n  \\\"msgId\\\": \\\"MQWB0055E\\\",\\n  \\\"action\\\": \\\"Check the mqweb server logs for any additional information. Rectify the problem, which might require operations to be performed on the queue manager, and resubmit the request.\\\",\\n  \\\"completionCode\\\": 2,\\n  \\\"reasonCode\\\": 2053,\\n  \\\"type\\\": \\\"rest\\\",\\n  \\\"message\\\": \\\"MQWB0055E: An internal error occurred while communicating with the queue manager. The root MQ reason code was 2053 : MQRC_Q_FULL.\\\",\\n  \\\"explanation\\\": \\\"The REST API caught an exception when communicating with the queue manager. This might indicate that there was a problem with the queue manager, or the data or a parameter that was passed was incorrect.\\\"\\n}]}\"}\n"
+      },
+      {
+        "time_ns": 1796807332448862879,
+        "service": "go-app",
+        "matches": [
+          "MQRC_2053"
+        ],
+        "line": "{\"time\":\"2026-12-09T09:08:52.448601853Z\",\"level\":\"ERROR\",\"msg\":\"MQ operation failed\",\"event_type\":\"mq_operation_failed\",\"worker_id\":\"producer-11\",\"drug_id\":\"6018\",\"mqrc\":\"MQRC_2053_Q_FULL\",\"http_status\":503,\"detail\":\"{\\\"error\\\": [{\\n  \\\"msgId\\\": \\\"MQWB0055E\\\",\\n  \\\"action\\\": \\\"Check the mqweb server logs for any additional information. Rectify the problem, which might require operations to be performed on the queue manager, and resubmit the request.\\\",\\n  \\\"completionCode\\\": 2,\\n  \\\"reasonCode\\\": 2053,\\n  \\\"type\\\": \\\"rest\\\",\\n  \\\"message\\\": \\\"MQWB0055E: An internal error occurred while communicating with the queue manager. The root MQ reason code was 2053 : MQRC_Q_FULL.\\\",\\n  \\\"explanation\\\": \\\"The REST API caught an exception when communicating with the queue manager. This might indicate that there was a problem with the queue manager, or the data or a parameter that was passed was incorrect.\\\"\\n}]}\"}\n"
+      },
+      {
+        "time_ns": 1796807332448784269,
+        "service": "go-app",
+        "matches": [
+          "MQRC_2053"
+        ],
+        "line": "{\"time\":\"2026-12-09T09:08:52.448591617Z\",\"level\":\"ERROR\",\"msg\":\"MQ operation failed\",\"event_type\":\"mq_operation_failed\",\"worker_id\":\"producer-13\",\"drug_id\":\"6019\",\"mqrc\":\"MQRC_2053_Q_FULL\",\"http_status\":503,\"detail\":\"{\\\"error\\\": [{\\n  \\\"msgId\\\": \\\"MQWB0055E\\\",\\n  \\\"action\\\": \\\"Check the mqweb server logs for any additional information. Rectify the problem, which might require operations to be performed on the queue manager, and resubmit the request.\\\",\\n  \\\"completionCode\\\": 2,\\n  \\\"reasonCode\\\": 2053,\\n  \\\"type\\\": \\\"rest\\\",\\n  \\\"message\\\": \\\"MQWB0055E: An internal error occurred while communicating with the queue manager. The root MQ reason code was 2053 : MQRC_Q_FULL.\\\",\\n  \\\"explanation\\\": \\\"The REST API caught an exception when communicating with the queue manager. This might indicate that there was a problem with the queue manager, or the data or a parameter that was passed was incorrect.\\\"\\n}]}\"}\n"
+      },
+      {
+        "time_ns": 1796807332399050028,
+        "service": "go-app",
+        "matches": [
+          "MQRC_2053"
+        ],
+        "line": "{\"time\":\"2026-12-09T09:08:52.398885316Z\",\"level\":\"ERROR\",\"msg\":\"MQ operation failed\",\"event_type\":\"mq_operation_failed\",\"worker_id\":\"producer-10\",\"drug_id\":\"6015\",\"mqrc\":\"MQRC_2053_Q_FULL\",\"http_status\":503,\"detail\":\"{\\\"error\\\": [{\\n  \\\"msgId\\\": \\\"MQWB0055E\\\",\\n  \\\"action\\\": \\\"Check the mqweb server logs for any additional information. Rectify the problem, which might require operations to be performed on the queue manager, and resubmit the request.\\\",\\n  \\\"completionCode\\\": 2,\\n  \\\"reasonCode\\\": 2053,\\n  \\\"type\\\": \\\"rest\\\",\\n  \\\"message\\\": \\\"MQWB0055E: An internal error occurred while communicating with the queue manager. The root MQ reason code was 2053 : MQRC_Q_FULL.\\\",\\n  \\\"explanation\\\": \\\"The REST API caught an exception when communicating with the queue manager. This might indicate that there was a problem with the queue manager, or the data or a parameter that was passed was incorrect.\\\"\\n}]}\"}\n"
+      },
+      {
+        "time_ns": 1796807332398715853,
+        "service": "go-app",
+        "matches": [
+          "MQRC_2053"
+        ],
+        "line": "{\"time\":\"2026-12-09T09:08:52.398640988Z\",\"level\":\"ERROR\",\"msg\":\"MQ operation failed\",\"event_type\":\"mq_operation_failed\",\"worker_id\":\"producer-16\",\"drug_id\":\"6013\",\"mqrc\":\"MQRC_2053_Q_FULL\",\"http_status\":503,\"detail\":\"{\\\"error\\\": [{\\n  \\\"msgId\\\": \\\"MQWB0055E\\\",\\n  \\\"action\\\": \\\"Check the mqweb server logs for any additional information. Rectify the problem, which might require operations to be performed on the queue manager, and resubmit the request.\\\",\\n  \\\"completionCode\\\": 2,\\n  \\\"reasonCode\\\": 2053,\\n  \\\"type\\\": \\\"rest\\\",\\n  \\\"message\\\": \\\"MQWB0055E: An internal error occurred while communicating with the queue manager. The root MQ reason code was 2053 : MQRC_Q_FULL.\\\",\\n  \\\"explanation\\\": \\\"The REST API caught an exception when communicating with the queue manager. This might indicate that there was a problem with the queue manager, or the data or a parameter that was passed was incorrect.\\\"\\n}]}\"}\n"
+      },
+      {
+        "time_ns": 1796807332398689318,
+        "service": "go-app",
+        "matches": [
+          "MQRC_2053"
+        ],
+        "line": "{\"time\":\"2026-12-09T09:08:52.398613761Z\",\"level\":\"ERROR\",\"msg\":\"MQ operation failed\",\"event_type\":\"mq_operation_failed\",\"worker_id\":\"producer-5\",\"drug_id\":\"6008\",\"mqrc\":\"MQRC_2053_Q_FULL\",\"http_status\":503,\"detail\":\"{\\\"error\\\": [{\\n  \\\"msgId\\\": \\\"MQWB0055E\\\",\\n  \\\"action\\\": \\\"Check the mqweb server logs for any additional information. Rectify the problem, which might require operations to be performed on the queue manager, and resubmit the request.\\\",\\n  \\\"completionCode\\\": 2,\\n  \\\"reasonCode\\\": 2053,\\n  \\\"type\\\": \\\"rest\\\",\\n  \\\"message\\\": \\\"MQWB0055E: An internal error occurred while communicating with the queue manager. The root MQ reason code was 2053 : MQRC_Q_FULL.\\\",\\n  \\\"explanation\\\": \\\"The REST API caught an exception when communicating with the queue manager. This might indicate that there was a problem with the queue manager, or the data or a parameter that was passed was incorrect.\\\"\\n}]}\"}\n"
+      },
+      {
+        "time_ns": 1796807332398507957,
+        "service": "go-app",
+        "matches": [
+          "MQRC_2053"
+        ],
+        "line": "{\"time\":\"2026-12-09T09:08:52.398385265Z\",\"level\":\"ERROR\",\"msg\":\"MQ operation failed\",\"event_type\":\"mq_operation_failed\",\"worker_id\":\"producer-3\",\"drug_id\":\"6014\",\"mqrc\":\"MQRC_2053_Q_FULL\",\"http_status\":503,\"detail\":\"{\\\"error\\\": [{\\n  \\\"msgId\\\": \\\"MQWB0055E\\\",\\n  \\\"action\\\": \\\"Check the mqweb server logs for any additional information. Rectify the problem, which might require operations to be performed on the queue manager, and resubmit the request.\\\",\\n  \\\"completionCode\\\": 2,\\n  \\\"reasonCode\\\": 2053,\\n  \\\"type\\\": \\\"rest\\\",\\n  \\\"message\\\": \\\"MQWB0055E: An internal error occurred while communicating with the queue manager. The root MQ reason code was 2053 : MQRC_Q_FULL.\\\",\\n  \\\"explanation\\\": \\\"The REST API caught an exception when communicating with the queue manager. This might indicate that there was a problem with the queue manager, or the data or a parameter that was passed was incorrect.\\\"\\n}]}\"}\n"
+      },
+      {
+        "time_ns": 1796807332397759943,
+        "service": "go-app",
+        "matches": [
+          "MQRC_2053"
+        ],
+        "line": "{\"time\":\"2026-12-09T09:08:52.397615834Z\",\"level\":\"ERROR\",\"msg\":\"MQ operation failed\",\"event_type\":\"mq_operation_failed\",\"worker_id\":\"producer-2\",\"drug_id\":\"6011\",\"mqrc\":\"MQRC_2053_Q_FULL\",\"http_status\":503,\"detail\":\"{\\\"error\\\": [{\\n  \\\"msgId\\\": \\\"MQWB0055E\\\",\\n  \\\"action\\\": \\\"Check the mqweb server logs for any additional information. Rectify the problem, which might require operations to be performed on the queue manager, and resubmit the request.\\\",\\n  \\\"completionCode\\\": 2,\\n  \\\"reasonCode\\\": 2053,\\n  \\\"type\\\": \\\"rest\\\",\\n  \\\"message\\\": \\\"MQWB0055E: An internal error occurred while communicating with the queue manager. The root MQ reason code was 2053 : MQRC_Q_FULL.\\\",\\n  \\\"explanation\\\": \\\"The REST API caught an exception when communicating with the queue manager. This might indicate that there was a problem with the queue manager, or the data or a parameter that was passed was incorrect.\\\"\\n}]}\"}\n"
+      },
+      {
+        "time_ns": 1796807332397744686,
+        "service": "go-app",
+        "matches": [
+          "MQRC_2053"
+        ],
+        "line": "{\"time\":\"2026-12-09T09:08:52.397536522Z\",\"level\":\"ERROR\",\"msg\":\"MQ operation failed\",\"event_type\":\"mq_operation_failed\",\"worker_id\":\"producer-7\",\"drug_id\":\"6012\",\"mqrc\":\"MQRC_2053_Q_FULL\",\"http_status\":503,\"detail\":\"{\\\"error\\\": [{\\n  \\\"msgId\\\": \\\"MQWB0055E\\\",\\n  \\\"action\\\": \\\"Check the mqweb server logs for any additional information. Rectify the problem, which might require operations to be performed on the queue manager, and resubmit the request.\\\",\\n  \\\"completionCode\\\": 2,\\n  \\\"reasonCode\\\": 2053,\\n  \\\"type\\\": \\\"rest\\\",\\n  \\\"message\\\": \\\"MQWB0055E: An internal error occurred while communicating with the queue manager. The root MQ reason code was 2053 : MQRC_Q_FULL.\\\",\\n  \\\"explanation\\\": \\\"The REST API caught an exception when communicating with the queue manager. This might indicate that there was a problem with the queue manager, or the data or a parameter that was passed was incorrect.\\\"\\n}]}\"}\n"
+      },
+      {
+        "time_ns": 1796807332397723494,
+        "service": "go-app",
+        "matches": [
+          "MQRC_2053"
+        ],
+        "line": "{\"time\":\"2026-12-09T09:08:52.397538835Z\",\"level\":\"ERROR\",\"msg\":\"MQ operation failed\",\"event_type\":\"mq_operation_failed\",\"worker_id\":\"producer-8\",\"drug_id\":\"6010\",\"mqrc\":\"MQRC_2053_Q_FULL\",\"http_status\":503,\"detail\":\"{\\\"error\\\": [{\\n  \\\"msgId\\\": \\\"MQWB0055E\\\",\\n  \\\"action\\\": \\\"Check the mqweb server logs for any additional information. Rectify the problem, which might require operations to be performed on the queue manager, and resubmit the request.\\\",\\n  \\\"completionCode\\\": 2,\\n  \\\"reasonCode\\\": 2053,\\n  \\\"type\\\": \\\"rest\\\",\\n  \\\"message\\\": \\\"MQWB0055E: An internal error occurred while communicating with the queue manager. The root MQ reason code was 2053 : MQRC_Q_FULL.\\\",\\n  \\\"explanation\\\": \\\"The REST API caught an exception when communicating with the queue manager. This might indicate that there was a problem with the queue manager, or the data or a parameter that was passed was incorrect.\\\"\\n}]}\"}\n"
+      },
+      {
+        "time_ns": 1796807332397638238,
+        "service": "go-app",
+        "matches": [
+          "MQRC_2053"
+        ],
+        "line": "{\"time\":\"2026-12-09T09:08:52.397390956Z\",\"level\":\"ERROR\",\"msg\":\"MQ operation failed\",\"event_type\":\"mq_operation_failed\",\"worker_id\":\"producer-15\",\"drug_id\":\"6009\",\"mqrc\":\"MQRC_2053_Q_FULL\",\"http_status\":503,\"detail\":\"{\\\"error\\\": [{\\n  \\\"msgId\\\": \\\"MQWB0055E\\\",\\n  \\\"action\\\": \\\"Check the mqweb server logs for any additional information. Rectify the problem, which might require operations to be performed on the queue manager, and resubmit the request.\\\",\\n  \\\"completionCode\\\": 2,\\n  \\\"reasonCode\\\": 2053,\\n  \\\"type\\\": \\\"rest\\\",\\n  \\\"message\\\": \\\"MQWB0055E: An internal error occurred while communicating with the queue manager. The root MQ reason code was 2053 : MQRC_Q_FULL.\\\",\\n  \\\"explanation\\\": \\\"The REST API caught an exception when communicating with the queue manager. This might indicate that there was a problem with the queue manager, or the data or a parameter that was passed was incorrect.\\\"\\n}]}\"}\n"
+      },
+      {
+        "time_ns": 1796807331944047755,
+        "service": "go-app",
+        "matches": [
+          "MQRC_2053"
+        ],
+        "line": "{\"time\":\"2026-12-09T09:08:51.943888871Z\",\"level\":\"ERROR\",\"msg\":\"MQ operation failed\",\"event_type\":\"mq_operation_failed\",\"worker_id\":\"producer-11\",\"drug_id\":\"5989\",\"mqrc\":\"MQRC_2053_Q_FULL\",\"http_status\":503,\"detail\":\"{\\\"error\\\": [{\\n  \\\"msgId\\\": \\\"MQWB0055E\\\",\\n  \\\"action\\\": \\\"Check the mqweb server logs for any additional information. Rectify the problem, which might require operations to be performed on the queue manager, and resubmit the request.\\\",\\n  \\\"completionCode\\\": 2,\\n  \\\"reasonCode\\\": 2053,\\n  \\\"type\\\": \\\"rest\\\",\\n  \\\"message\\\": \\\"MQWB0055E: An internal error occurred while communicating with the queue manager. The root MQ reason code was 2053 : MQRC_Q_FULL.\\\",\\n  \\\"explanation\\\": \\\"The REST API caught an exception when communicating with the queue manager. This might indicate that there was a problem with the queue manager, or the data or a parameter that was passed was incorrect.\\\"\\n}]}\"}\n"
+      },
+      {
+        "time_ns": 1796807331939891947,
+        "service": "go-app",
+        "matches": [
+          "MQRC_2053"
+        ],
+        "line": "{\"time\":\"2026-12-09T09:08:51.939588503Z\",\"level\":\"ERROR\",\"msg\":\"MQ operation failed\",\"event_type\":\"mq_operation_failed\",\"worker_id\":\"producer-6\",\"drug_id\":\"5988\",\"mqrc\":\"MQRC_2053_Q_FULL\",\"http_status\":503,\"detail\":\"{\\\"error\\\": [{\\n  \\\"msgId\\\": \\\"MQWB0055E\\\",\\n  \\\"action\\\": \\\"Check the mqweb server logs for any additional information. Rectify the problem, which might require operations to be performed on the queue manager, and resubmit the request.\\\",\\n  \\\"completionCode\\\": 2,\\n  \\\"reasonCode\\\": 2053,\\n  \\\"type\\\": \\\"rest\\\",\\n  \\\"message\\\": \\\"MQWB0055E: An internal error occurred while communicating with the queue manager. The root MQ reason code was 2053 : MQRC_Q_FULL.\\\",\\n  \\\"explanation\\\": \\\"The REST API caught an exception when communicating with the queue manager. This might indicate that there was a problem with the queue manager, or the data or a parameter that was passed was incorrect.\\\"\\n}]}\"}\n"
+      },
+      {
+        "time_ns": 1796807331893871867,
+        "service": "go-app",
+        "matches": [
+          "MQRC_2053"
+        ],
+        "line": "{\"time\":\"2026-12-09T09:08:51.893798121Z\",\"level\":\"ERROR\",\"msg\":\"MQ operation failed\",\"event_type\":\"mq_operation_failed\",\"worker_id\":\"producer-10\",\"drug_id\":\"5987\",\"mqrc\":\"MQRC_2053_Q_FULL\",\"http_status\":503,\"detail\":\"{\\\"error\\\": [{\\n  \\\"msgId\\\": \\\"MQWB0055E\\\",\\n  \\\"action\\\": \\\"Check the mqweb server logs for any additional information. Rectify the problem, which might require operations to be performed on the queue manager, and resubmit the request.\\\",\\n  \\\"completionCode\\\": 2,\\n  \\\"reasonCode\\\": 2053,\\n  \\\"type\\\": \\\"rest\\\",\\n  \\\"message\\\": \\\"MQWB0055E: An internal error occurred while communicating with the queue manager. The root MQ reason code was 2053 : MQRC_Q_FULL.\\\",\\n  \\\"explanation\\\": \\\"The REST API caught an exception when communicating with the queue manager. This might indicate that there was a problem with the queue manager, or the data or a parameter that was passed was incorrect.\\\"\\n}]}\"}\n"
+      },
+      {
+        "time_ns": 1796807331893392431,
+        "service": "go-app",
+        "matches": [
+          "MQRC_2053"
+        ],
+        "line": "{\"time\":\"2026-12-09T09:08:51.893280039Z\",\"level\":\"ERROR\",\"msg\":\"MQ operation failed\",\"event_type\":\"mq_operation_failed\",\"worker_id\":\"producer-3\",\"drug_id\":\"5985\",\"mqrc\":\"MQRC_2053_Q_FULL\",\"http_status\":503,\"detail\":\"{\\\"error\\\": [{\\n  \\\"msgId\\\": \\\"MQWB0055E\\\",\\n  \\\"action\\\": \\\"Check the mqweb server logs for any additional information. Rectify the problem, which might require operations to be performed on the queue manager, and resubmit the request.\\\",\\n  \\\"completionCode\\\": 2,\\n  \\\"reasonCode\\\": 2053,\\n  \\\"type\\\": \\\"rest\\\",\\n  \\\"message\\\": \\\"MQWB0055E: An internal error occurred while communicating with the queue manager. The root MQ reason code was 2053 : MQRC_Q_FULL.\\\",\\n  \\\"explanation\\\": \\\"The REST API caught an exception when communicating with the queue manager. This might indicate that there was a problem with the queue manager, or the data or a parameter that was passed was incorrect.\\\"\\n}]}\"}\n"
+      },
+      {
+        "time_ns": 1796807331893262517,
+        "service": "go-app",
+        "matches": [
+          "MQRC_2053"
+        ],
+        "line": "{\"time\":\"2026-12-09T09:08:51.893089865Z\",\"level\":\"ERROR\",\"msg\":\"MQ operation failed\",\"event_type\":\"mq_operation_failed\",\"worker_id\":\"producer-16\",\"drug_id\":\"5986\",\"mqrc\":\"MQRC_2053_Q_FULL\",\"http_status\":503,\"detail\":\"{\\\"error\\\": [{\\n  \\\"msgId\\\": \\\"MQWB0055E\\\",\\n  \\\"action\\\": \\\"Check the mqweb server logs for any additional information. Rectify the problem, which might require operations to be performed on the queue manager, and resubmit the request.\\\",\\n  \\\"completionCode\\\": 2,\\n  \\\"reasonCode\\\": 2053,\\n  \\\"type\\\": \\\"rest\\\",\\n  \\\"message\\\": \\\"MQWB0055E: An internal error occurred while communicating with the queue manager. The root MQ reason code was 2053 : MQRC_Q_FULL.\\\",\\n  \\\"explanation\\\": \\\"The REST API caught an exception when communicating with the queue manager. This might indicate that there was a problem with the queue manager, or the data or a parameter that was passed was incorrect.\\\"\\n}]}\"}\n"
+      },
+      {
+        "time_ns": 1796807331892919560,
+        "service": "go-app",
+        "matches": [
+          "MQRC_2053"
+        ],
+        "line": "{\"time\":\"2026-12-09T09:08:51.892773858Z\",\"level\":\"ERROR\",\"msg\":\"MQ operation failed\",\"event_type\":\"mq_operation_failed\",\"worker_id\":\"producer-7\",\"drug_id\":\"5984\",\"mqrc\":\"MQRC_2053_Q_FULL\",\"http_status\":503,\"detail\":\"{\\\"error\\\": [{\\n  \\\"msgId\\\": \\\"MQWB0055E\\\",\\n  \\\"action\\\": \\\"Check the mqweb server logs for any additional information. Rectify the problem, which might require operations to be performed on the queue manager, and resubmit the request.\\\",\\n  \\\"completionCode\\\": 2,\\n  \\\"reasonCode\\\": 2053,\\n  \\\"type\\\": \\\"rest\\\",\\n  \\\"message\\\": \\\"MQWB0055E: An internal error occurred while communicating with the queue manager. The root MQ reason code was 2053 : MQRC_Q_FULL.\\\",\\n  \\\"explanation\\\": \\\"The REST API caught an exception when communicating with the queue manager. This might indicate that there was a problem with the queue manager, or the data or a parameter that was passed was incorrect.\\\"\\n}]}\"}\n"
+      },
+      {
+        "time_ns": 1796807331892826943,
+        "service": "go-app",
+        "matches": [
+          "MQRC_2053"
+        ],
+        "line": "{\"time\":\"2026-12-09T09:08:51.892549593Z\",\"level\":\"ERROR\",\"msg\":\"MQ operation failed\",\"event_type\":\"mq_operation_failed\",\"worker_id\":\"producer-15\",\"drug_id\":\"5981\",\"mqrc\":\"MQRC_2053_Q_FULL\",\"http_status\":503,\"detail\":\"{\\\"error\\\": [{\\n  \\\"msgId\\\": \\\"MQWB0055E\\\",\\n  \\\"action\\\": \\\"Check the mqweb server logs for any additional information. Rectify the problem, which might require operations to be performed on the queue manager, and resubmit the request.\\\",\\n  \\\"completionCode\\\": 2,\\n  \\\"reasonCode\\\": 2053,\\n  \\\"type\\\": \\\"rest\\\",\\n  \\\"message\\\": \\\"MQWB0055E: An internal error occurred while communicating with the queue manager. The root MQ reason code was 2053 : MQRC_Q_FULL.\\\",\\n  \\\"explanation\\\": \\\"The REST API caught an exception when communicating with the queue manager. This might indicate that there was a problem with the queue manager, or the data or a parameter that was passed was incorrect.\\\"\\n}]}\"}\n"
+      },
+      {
+        "time_ns": 1796807331892779195,
+        "service": "go-app",
+        "matches": [
+          "MQRC_2053"
+        ],
+        "line": "{\"time\":\"2026-12-09T09:08:51.892494451Z\",\"level\":\"ERROR\",\"msg\":\"MQ operation failed\",\"event_type\":\"mq_operation_failed\",\"worker_id\":\"producer-8\",\"drug_id\":\"5983\",\"mqrc\":\"MQRC_2053_Q_FULL\",\"http_status\":503,\"detail\":\"{\\\"error\\\": [{\\n  \\\"msgId\\\": \\\"MQWB0055E\\\",\\n  \\\"action\\\": \\\"Check the mqweb server logs for any additional information. Rectify the problem, which might require operations to be performed on the queue manager, and resubmit the request.\\\",\\n  \\\"completionCode\\\": 2,\\n  \\\"reasonCode\\\": 2053,\\n  \\\"type\\\": \\\"rest\\\",\\n  \\\"message\\\": \\\"MQWB0055E: An internal error occurred while communicating with the queue manager. The root MQ reason code was 2053 : MQRC_Q_FULL.\\\",\\n  \\\"explanation\\\": \\\"The REST API caught an exception when communicating with the queue manager. This might indicate that there was a problem with the queue manager, or the data or a parameter that was passed was incorrect.\\\"\\n}]}\"}\n"
+      },
+      {
+        "time_ns": 1796807331892725537,
+        "service": "go-app",
+        "matches": [
+          "MQRC_2053"
+        ],
+        "line": "{\"time\":\"2026-12-09T09:08:51.892487653Z\",\"level\":\"ERROR\",\"msg\":\"MQ operation failed\",\"event_type\":\"mq_operation_failed\",\"worker_id\":\"producer-2\",\"drug_id\":\"5980\",\"mqrc\":\"MQRC_2053_Q_FULL\",\"http_status\":503,\"detail\":\"{\\\"error\\\": [{\\n  \\\"msgId\\\": \\\"MQWB0055E\\\",\\n  \\\"action\\\": \\\"Check the mqweb server logs for any additional information. Rectify the problem, which might require operations to be performed on the queue manager, and resubmit the request.\\\",\\n  \\\"completionCode\\\": 2,\\n  \\\"reasonCode\\\": 2053,\\n  \\\"type\\\": \\\"rest\\\",\\n  \\\"message\\\": \\\"MQWB0055E: An internal error occurred while communicating with the queue manager. The root MQ reason code was 2053 : MQRC_Q_FULL.\\\",\\n  \\\"explanation\\\": \\\"The REST API caught an exception when communicating with the queue manager. This might indicate that there was a problem with the queue manager, or the data or a parameter that was passed was incorrect.\\\"\\n}]}\"}\n"
+      },
+      {
+        "time_ns": 1796807331892570790,
+        "service": "go-app",
+        "matches": [
+          "MQRC_2053"
+        ],
+        "line": "{\"time\":\"2026-12-09T09:08:51.892385275Z\",\"level\":\"ERROR\",\"msg\":\"MQ operation failed\",\"event_type\":\"mq_operation_failed\",\"worker_id\":\"producer-5\",\"drug_id\":\"5982\",\"mqrc\":\"MQRC_2053_Q_FULL\",\"http_status\":503,\"detail\":\"{\\\"error\\\": [{\\n  \\\"msgId\\\": \\\"MQWB0055E\\\",\\n  \\\"action\\\": \\\"Check the mqweb server logs for any additional information. Rectify the problem, which might require operations to be performed on the queue manager, and resubmit the request.\\\",\\n  \\\"completionCode\\\": 2,\\n  \\\"reasonCode\\\": 2053,\\n  \\\"type\\\": \\\"rest\\\",\\n  \\\"message\\\": \\\"MQWB0055E: An internal error occurred while communicating with the queue manager. The root MQ reason code was 2053 : MQRC_Q_FULL.\\\",\\n  \\\"explanation\\\": \\\"The REST API caught an exception when communicating with the queue manager. This might indicate that there was a problem with the queue manager, or the data or a parameter that was passed was incorrect.\\\"\\n}]}\"}\n"
+      },
+      {
+        "time_ns": 1796807331890097980,
+        "service": "go-app",
+        "matches": [
+          "MQRC_2053"
+        ],
+        "line": "{\"time\":\"2026-12-09T09:08:51.889921816Z\",\"level\":\"ERROR\",\"msg\":\"MQ operation failed\",\"event_type\":\"mq_operation_failed\",\"worker_id\":\"producer-13\",\"drug_id\":\"5978\",\"mqrc\":\"MQRC_2053_Q_FULL\",\"http_status\":503,\"detail\":\"{\\\"error\\\": [{\\n  \\\"msgId\\\": \\\"MQWB0055E\\\",\\n  \\\"action\\\": \\\"Check the mqweb server logs for any additional information. Rectify the problem, which might require operations to be performed on the queue manager, and resubmit the request.\\\",\\n  \\\"completionCode\\\": 2,\\n  \\\"reasonCode\\\": 2053,\\n  \\\"type\\\": \\\"rest\\\",\\n  \\\"message\\\": \\\"MQWB0055E: An internal error occurred while communicating with the queue manager. The root MQ reason code was 2053 : MQRC_Q_FULL.\\\",\\n  \\\"explanation\\\": \\\"The REST API caught an exception when communicating with the queue manager. This might indicate that there was a problem with the queue manager, or the data or a parameter that was passed was incorrect.\\\"\\n}]}\"}\n"
+      },
+      {
+        "time_ns": 1796807331838003412,
+        "service": "go-app",
+        "matches": [
+          "MQRC_2053"
+        ],
+        "line": "{\"time\":\"2026-12-09T09:08:51.837841445Z\",\"level\":\"ERROR\",\"msg\":\"MQ operation failed\",\"event_type\":\"mq_operation_failed\",\"worker_id\":\"producer-1\",\"drug_id\":\"5975\",\"mqrc\":\"MQRC_2053_Q_FULL\",\"http_status\":503,\"detail\":\"{\\\"error\\\": [{\\n  \\\"msgId\\\": \\\"MQWB0055E\\\",\\n  \\\"action\\\": \\\"Check the mqweb server logs for any additional information. Rectify the problem, which might require operations to be performed on the queue manager, and resubmit the request.\\\",\\n  \\\"completionCode\\\": 2,\\n  \\\"reasonCode\\\": 2053,\\n  \\\"type\\\": \\\"rest\\\",\\n  \\\"message\\\": \\\"MQWB0055E: An internal error occurred while communicating with the queue manager. The root MQ reason code was 2053 : MQRC_Q_FULL.\\\",\\n  \\\"explanation\\\": \\\"The REST API caught an exception when communicating with the queue manager. This might indicate that there was a problem with the queue manager, or the data or a parameter that was passed was incorrect.\\\"\\n}]}\"}\n"
+      },
+      {
+        "time_ns": 1796807331837948859,
+        "service": "go-app",
+        "matches": [
+          "MQRC_2053"
+        ],
+        "line": "{\"time\":\"2026-12-09T09:08:51.837828679Z\",\"level\":\"ERROR\",\"msg\":\"MQ operation failed\",\"event_type\":\"mq_operation_failed\",\"worker_id\":\"producer-4\",\"drug_id\":\"5976\",\"mqrc\":\"MQRC_2053_Q_FULL\",\"http_status\":503,\"detail\":\"{\\\"error\\\": [{\\n  \\\"msgId\\\": \\\"MQWB0055E\\\",\\n  \\\"action\\\": \\\"Check the mqweb server logs for any additional information. Rectify the problem, which might require operations to be performed on the queue manager, and resubmit the request.\\\",\\n  \\\"completionCode\\\": 2,\\n  \\\"reasonCode\\\": 2053,\\n  \\\"type\\\": \\\"rest\\\",\\n  \\\"message\\\": \\\"MQWB0055E: An internal error occurred while communicating with the queue manager. The root MQ reason code was 2053 : MQRC_Q_FULL.\\\",\\n  \\\"explanation\\\": \\\"The REST API caught an exception when communicating with the queue manager. This might indicate that there was a problem with the queue manager, or the data or a parameter that was passed was incorrect.\\\"\\n}]}\"}\n"
+      },
+      {
+        "time_ns": 1796807331837148366,
+        "service": "go-app",
+        "matches": [
+          "MQRC_2053"
+        ],
+        "line": "{\"time\":\"2026-12-09T09:08:51.836961601Z\",\"level\":\"ERROR\",\"msg\":\"MQ operation failed\",\"event_type\":\"mq_operation_failed\",\"worker_id\":\"producer-14\",\"drug_id\":\"5973\",\"mqrc\":\"MQRC_2053_Q_FULL\",\"http_status\":503,\"detail\":\"{\\\"error\\\": [{\\n  \\\"msgId\\\": \\\"MQWB0055E\\\",\\n  \\\"action\\\": \\\"Check the mqweb server logs for any additional information. Rectify the problem, which might require operations to be performed on the queue manager, and resubmit the request.\\\",\\n  \\\"completionCode\\\": 2,\\n  \\\"reasonCode\\\": 2053,\\n  \\\"type\\\": \\\"rest\\\",\\n  \\\"message\\\": \\\"MQWB0055E: An internal error occurred while communicating with the queue manager. The root MQ reason code was 2053 : MQRC_Q_FULL.\\\",\\n  \\\"explanation\\\": \\\"The REST API caught an exception when communicating with the queue manager. This might indicate that there was a problem with the queue manager, or the data or a parameter that was passed was incorrect.\\\"\\n}]}\"}\n"
+      },
+      {
+        "time_ns": 1796807331836858542,
+        "service": "go-app",
+        "matches": [
+          "MQRC_2053"
+        ],
+        "line": "{\"time\":\"2026-12-09T09:08:51.836662462Z\",\"level\":\"ERROR\",\"msg\":\"MQ operation failed\",\"event_type\":\"mq_operation_failed\",\"worker_id\":\"producer-9\",\"drug_id\":\"5974\",\"mqrc\":\"MQRC_2053_Q_FULL\",\"http_status\":503,\"detail\":\"{\\\"error\\\": [{\\n  \\\"msgId\\\": \\\"MQWB0055E\\\",\\n  \\\"action\\\": \\\"Check the mqweb server logs for any additional information. Rectify the problem, which might require operations to be performed on the queue manager, and resubmit the request.\\\",\\n  \\\"completionCode\\\": 2,\\n  \\\"reasonCode\\\": 2053,\\n  \\\"type\\\": \\\"rest\\\",\\n  \\\"message\\\": \\\"MQWB0055E: An internal error occurred while communicating with the queue manager. The root MQ reason code was 2053 : MQRC_Q_FULL.\\\",\\n  \\\"explanation\\\": \\\"The REST API caught an exception when communicating with the queue manager. This might indicate that there was a problem with the queue manager, or the data or a parameter that was passed was incorrect.\\\"\\n}]}\"}\n"
+      },
+      {
+        "time_ns": 1796807331433329369,
+        "service": "go-app",
+        "matches": [
+          "MQRC_2053"
+        ],
+        "line": "{\"time\":\"2026-12-09T09:08:51.433051373Z\",\"level\":\"ERROR\",\"msg\":\"MQ operation failed\",\"event_type\":\"mq_operation_failed\",\"worker_id\":\"producer-6\",\"drug_id\":\"5956\",\"mqrc\":\"MQRC_2053_Q_FULL\",\"http_status\":503,\"detail\":\"{\\\"error\\\": [{\\n  \\\"msgId\\\": \\\"MQWB0055E\\\",\\n  \\\"action\\\": \\\"Check the mqweb server logs for any additional information. Rectify the problem, which might require operations to be performed on the queue manager, and resubmit the request.\\\",\\n  \\\"completionCode\\\": 2,\\n  \\\"reasonCode\\\": 2053,\\n  \\\"type\\\": \\\"rest\\\",\\n  \\\"message\\\": \\\"MQWB0055E: An internal error occurred while communicating with the queue manager. The root MQ reason code was 2053 : MQRC_Q_FULL.\\\",\\n  \\\"explanation\\\": \\\"The REST API caught an exception when communicating with the queue manager. This might indicate that there was a problem with the queue manager, or the data or a parameter that was passed was incorrect.\\\"\\n}]}\"}\n"
+      },
+      {
+        "time_ns": 1796807331384495945,
+        "service": "go-app",
+        "matches": [
+          "MQRC_2053"
+        ],
+        "line": "{\"time\":\"2026-12-09T09:08:51.384355424Z\",\"level\":\"ERROR\",\"msg\":\"MQ operation failed\",\"event_type\":\"mq_operation_failed\",\"worker_id\":\"producer-16\",\"drug_id\":\"5955\",\"mqrc\":\"MQRC_2053_Q_FULL\",\"http_status\":503,\"detail\":\"{\\\"error\\\": [{\\n  \\\"msgId\\\": \\\"MQWB0055E\\\",\\n  \\\"action\\\": \\\"Check the mqweb server logs for any additional information. Rectify the problem, which might require operations to be performed on the queue manager, and resubmit the request.\\\",\\n  \\\"completionCode\\\": 2,\\n  \\\"reasonCode\\\": 2053,\\n  \\\"type\\\": \\\"rest\\\",\\n  \\\"message\\\": \\\"MQWB0055E: An internal error occurred while communicating with the queue manager. The root MQ reason code was 2053 : MQRC_Q_FULL.\\\",\\n  \\\"explanation\\\": \\\"The REST API caught an exception when communicating with the queue manager. This might indicate that there was a problem with the queue manager, or the data or a parameter that was passed was incorrect.\\\"\\n}]}\"}\n"
+      },
+      {
+        "time_ns": 1796807331381429030,
+        "service": "go-app",
+        "matches": [
+          "MQRC_2053"
+        ],
+        "line": "{\"time\":\"2026-12-09T09:08:51.381175064Z\",\"level\":\"ERROR\",\"msg\":\"MQ operation failed\",\"event_type\":\"mq_operation_failed\",\"worker_id\":\"producer-5\",\"drug_id\":\"5953\",\"mqrc\":\"MQRC_2053_Q_FULL\",\"http_status\":503,\"detail\":\"{\\\"error\\\": [{\\n  \\\"msgId\\\": \\\"MQWB0055E\\\",\\n  \\\"action\\\": \\\"Check the mqweb server logs for any additional information. Rectify the problem, which might require operations to be performed on the queue manager, and resubmit the request.\\\",\\n  \\\"completionCode\\\": 2,\\n  \\\"reasonCode\\\": 2053,\\n  \\\"type\\\": \\\"rest\\\",\\n  \\\"message\\\": \\\"MQWB0055E: An internal error occurred while communicating with the queue manager. The root MQ reason code was 2053 : MQRC_Q_FULL.\\\",\\n  \\\"explanation\\\": \\\"The REST API caught an exception when communicating with the queue manager. This might indicate that there was a problem with the queue manager, or the data or a parameter that was passed was incorrect.\\\"\\n}]}\"}\n"
+      },
+      {
+        "time_ns": 1796807331381406219,
+        "service": "go-app",
+        "matches": [
+          "MQRC_2053"
+        ],
+        "line": "{\"time\":\"2026-12-09T09:08:51.381174153Z\",\"level\":\"ERROR\",\"msg\":\"MQ operation failed\",\"event_type\":\"mq_operation_failed\",\"worker_id\":\"producer-15\",\"drug_id\":\"5952\",\"mqrc\":\"MQRC_2053_Q_FULL\",\"http_status\":503,\"detail\":\"{\\\"error\\\": [{\\n  \\\"msgId\\\": \\\"MQWB0055E\\\",\\n  \\\"action\\\": \\\"Check the mqweb server logs for any additional information. Rectify the problem, which might require operations to be performed on the queue manager, and resubmit the request.\\\",\\n  \\\"completionCode\\\": 2,\\n  \\\"reasonCode\\\": 2053,\\n  \\\"type\\\": \\\"rest\\\",\\n  \\\"message\\\": \\\"MQWB0055E: An internal error occurred while communicating with the queue manager. The root MQ reason code was 2053 : MQRC_Q_FULL.\\\",\\n  \\\"explanation\\\": \\\"The REST API caught an exception when communicating with the queue manager. This might indicate that there was a problem with the queue manager, or the data or a parameter that was passed was incorrect.\\\"\\n}]}\"}\n"
+      },
+      {
+        "time_ns": 1796807331381341171,
+        "service": "go-app",
+        "matches": [
+          "MQRC_2053"
+        ],
+        "line": "{\"time\":\"2026-12-09T09:08:51.381156229Z\",\"level\":\"ERROR\",\"msg\":\"MQ operation failed\",\"event_type\":\"mq_operation_failed\",\"worker_id\":\"producer-2\",\"drug_id\":\"5954\",\"mqrc\":\"MQRC_2053_Q_FULL\",\"http_status\":503,\"detail\":\"{\\\"error\\\": [{\\n  \\\"msgId\\\": \\\"MQWB0055E\\\",\\n  \\\"action\\\": \\\"Check the mqweb server logs for any additional information. Rectify the problem, which might require operations to be performed on the queue manager, and resubmit the request.\\\",\\n  \\\"completionCode\\\": 2,\\n  \\\"reasonCode\\\": 2053,\\n  \\\"type\\\": \\\"rest\\\",\\n  \\\"message\\\": \\\"MQWB0055E: An internal error occurred while communicating with the queue manager. The root MQ reason code was 2053 : MQRC_Q_FULL.\\\",\\n  \\\"explanation\\\": \\\"The REST API caught an exception when communicating with the queue manager. This might indicate that there was a problem with the queue manager, or the data or a parameter that was passed was incorrect.\\\"\\n}]}\"}\n"
+      },
+      {
+        "time_ns": 1796807331377723710,
+        "service": "go-app",
+        "matches": [
+          "MQRC_2053"
+        ],
+        "line": "{\"time\":\"2026-12-09T09:08:51.377519924Z\",\"level\":\"ERROR\",\"msg\":\"MQ operation failed\",\"event_type\":\"mq_operation_failed\",\"worker_id\":\"producer-13\",\"drug_id\":\"5951\",\"mqrc\":\"MQRC_2053_Q_FULL\",\"http_status\":503,\"detail\":\"{\\\"error\\\": [{\\n  \\\"msgId\\\": \\\"MQWB0055E\\\",\\n  \\\"action\\\": \\\"Check the mqweb server logs for any additional information. Rectify the problem, which might require operations to be performed on the queue manager, and resubmit the request.\\\",\\n  \\\"completionCode\\\": 2,\\n  \\\"reasonCode\\\": 2053,\\n  \\\"type\\\": \\\"rest\\\",\\n  \\\"message\\\": \\\"MQWB0055E: An internal error occurred while communicating with the queue manager. The root MQ reason code was 2053 : MQRC_Q_FULL.\\\",\\n  \\\"explanation\\\": \\\"The REST API caught an exception when communicating with the queue manager. This might indicate that there was a problem with the queue manager, or the data or a parameter that was passed was incorrect.\\\"\\n}]}\"}\n"
+      },
+      {
+        "time_ns": 1796807331333441309,
+        "service": "go-app",
+        "matches": [
+          "MQRC_2053"
+        ],
+        "line": "{\"time\":\"2026-12-09T09:08:51.33336514Z\",\"level\":\"ERROR\",\"msg\":\"MQ operation failed\",\"event_type\":\"mq_operation_failed\",\"worker_id\":\"producer-4\",\"drug_id\":\"5947\",\"mqrc\":\"MQRC_2053_Q_FULL\",\"http_status\":503,\"detail\":\"{\\\"error\\\": [{\\n  \\\"msgId\\\": \\\"MQWB0055E\\\",\\n  \\\"action\\\": \\\"Check the mqweb server logs for any additional information. Rectify the problem, which might require operations to be performed on the queue manager, and resubmit the request.\\\",\\n  \\\"completionCode\\\": 2,\\n  \\\"reasonCode\\\": 2053,\\n  \\\"type\\\": \\\"rest\\\",\\n  \\\"message\\\": \\\"MQWB0055E: An internal error occurred while communicating with the queue manager. The root MQ reason code was 2053 : MQRC_Q_FULL.\\\",\\n  \\\"explanation\\\": \\\"The REST API caught an exception when communicating with the queue manager. This might indicate that there was a problem with the queue manager, or the data or a parameter that was passed was incorrect.\\\"\\n}]}\"}\n"
+      },
+      {
+        "time_ns": 1796807331333400946,
+        "service": "go-app",
+        "matches": [
+          "MQRC_2053"
+        ],
+        "line": "{\"time\":\"2026-12-09T09:08:51.333324306Z\",\"level\":\"ERROR\",\"msg\":\"MQ operation failed\",\"event_type\":\"mq_operation_failed\",\"worker_id\":\"producer-1\",\"drug_id\":\"5948\",\"mqrc\":\"MQRC_2053_Q_FULL\",\"http_status\":503,\"detail\":\"{\\\"error\\\": [{\\n  \\\"msgId\\\": \\\"MQWB0055E\\\",\\n  \\\"action\\\": \\\"Check the mqweb server logs for any additional information. Rectify the problem, which might require operations to be performed on the queue manager, and resubmit the request.\\\",\\n  \\\"completionCode\\\": 2,\\n  \\\"reasonCode\\\": 2053,\\n  \\\"type\\\": \\\"rest\\\",\\n  \\\"message\\\": \\\"MQWB0055E: An internal error occurred while communicating with the queue manager. The root MQ reason code was 2053 : MQRC_Q_FULL.\\\",\\n  \\\"explanation\\\": \\\"The REST API caught an exception when communicating with the queue manager. This might indicate that there was a problem with the queue manager, or the data or a parameter that was passed was incorrect.\\\"\\n}]}\"}\n"
+      },
+      {
+        "time_ns": 1796807331332591108,
+        "service": "go-app",
+        "matches": [
+          "MQRC_2053"
+        ],
+        "line": "{\"time\":\"2026-12-09T09:08:51.332436608Z\",\"level\":\"ERROR\",\"msg\":\"MQ operation failed\",\"event_type\":\"mq_operation_failed\",\"worker_id\":\"producer-9\",\"drug_id\":\"5946\",\"mqrc\":\"MQRC_2053_Q_FULL\",\"http_status\":503,\"detail\":\"{\\\"error\\\": [{\\n  \\\"msgId\\\": \\\"MQWB0055E\\\",\\n  \\\"action\\\": \\\"Check the mqweb server logs for any additional information. Rectify the problem, which might require operations to be performed on the queue manager, and resubmit the request.\\\",\\n  \\\"completionCode\\\": 2,\\n  \\\"reasonCode\\\": 2053,\\n  \\\"type\\\": \\\"rest\\\",\\n  \\\"message\\\": \\\"MQWB0055E: An internal error occurred while communicating with the queue manager. The root MQ reason code was 2053 : MQRC_Q_FULL.\\\",\\n  \\\"explanation\\\": \\\"The REST API caught an exception when communicating with the queue manager. This might indicate that there was a problem with the queue manager, or the data or a parameter that was passed was incorrect.\\\"\\n}]}\"}\n"
+      },
+      {
+        "time_ns": 1796807331331950267,
+        "service": "go-app",
+        "matches": [
+          "MQRC_2053"
+        ],
+        "line": "{\"time\":\"2026-12-09T09:08:51.331854562Z\",\"level\":\"ERROR\",\"msg\":\"MQ operation failed\",\"event_type\":\"mq_operation_failed\",\"worker_id\":\"producer-14\",\"drug_id\":\"5945\",\"mqrc\":\"MQRC_2053_Q_FULL\",\"http_status\":503,\"detail\":\"{\\\"error\\\": [{\\n  \\\"msgId\\\": \\\"MQWB0055E\\\",\\n  \\\"action\\\": \\\"Check the mqweb server logs for any additional information. Rectify the problem, which might require operations to be performed on the queue manager, and resubmit the request.\\\",\\n  \\\"completionCode\\\": 2,\\n  \\\"reasonCode\\\": 2053,\\n  \\\"type\\\": \\\"rest\\\",\\n  \\\"message\\\": \\\"MQWB0055E: An internal error occurred while communicating with the queue manager. The root MQ reason code was 2053 : MQRC_Q_FULL.\\\",\\n  \\\"explanation\\\": \\\"The REST API caught an exception when communicating with the queue manager. This might indicate that there was a problem with the queue manager, or the data or a parameter that was passed was incorrect.\\\"\\n}]}\"}\n"
+      },
+      {
+        "time_ns": 1796807331331874172,
+        "service": "go-app",
+        "matches": [
+          "MQRC_2053"
+        ],
+        "line": "{\"time\":\"2026-12-09T09:08:51.331742661Z\",\"level\":\"ERROR\",\"msg\":\"MQ operation failed\",\"event_type\":\"mq_operation_failed\",\"worker_id\":\"producer-8\",\"drug_id\":\"5944\",\"mqrc\":\"MQRC_2053_Q_FULL\",\"http_status\":503,\"detail\":\"{\\\"error\\\": [{\\n  \\\"msgId\\\": \\\"MQWB0055E\\\",\\n  \\\"action\\\": \\\"Check the mqweb server logs for any additional information. Rectify the problem, which might require operations to be performed on the queue manager, and resubmit the request.\\\",\\n  \\\"completionCode\\\": 2,\\n  \\\"reasonCode\\\": 2053,\\n  \\\"type\\\": \\\"rest\\\",\\n  \\\"message\\\": \\\"MQWB0055E: An internal error occurred while communicating with the queue manager. The root MQ reason code was 2053 : MQRC_Q_FULL.\\\",\\n  \\\"explanation\\\": \\\"The REST API caught an exception when communicating with the queue manager. This might indicate that there was a problem with the queue manager, or the data or a parameter that was passed was incorrect.\\\"\\n}]}\"}\n"
+      },
+      {
+        "time_ns": 1796807331330900155,
+        "service": "go-app",
+        "matches": [
+          "MQRC_2053"
+        ],
+        "line": "{\"time\":\"2026-12-09T09:08:51.330709325Z\",\"level\":\"ERROR\",\"msg\":\"MQ operation failed\",\"event_type\":\"mq_operation_failed\",\"worker_id\":\"producer-10\",\"drug_id\":\"5942\",\"mqrc\":\"MQRC_2053_Q_FULL\",\"http_status\":503,\"detail\":\"{\\\"error\\\": [{\\n  \\\"msgId\\\": \\\"MQWB0055E\\\",\\n  \\\"action\\\": \\\"Check the mqweb server logs for any additional information. Rectify the problem, which might require operations to be performed on the queue manager, and resubmit the request.\\\",\\n  \\\"completionCode\\\": 2,\\n  \\\"reasonCode\\\": 2053,\\n  \\\"type\\\": \\\"rest\\\",\\n  \\\"message\\\": \\\"MQWB0055E: An internal error occurred while communicating with the queue manager. The root MQ reason code was 2053 : MQRC_Q_FULL.\\\",\\n  \\\"explanation\\\": \\\"The REST API caught an exception when communicating with the queue manager. This might indicate that there was a problem with the queue manager, or the data or a parameter that was passed was incorrect.\\\"\\n}]}\"}\n"
+      },
+      {
+        "time_ns": 1796807331330818780,
+        "service": "go-app",
+        "matches": [
+          "MQRC_2053"
+        ],
+        "line": "{\"time\":\"2026-12-09T09:08:51.330630161Z\",\"level\":\"ERROR\",\"msg\":\"MQ operation failed\",\"event_type\":\"mq_operation_failed\",\"worker_id\":\"producer-7\",\"drug_id\":\"5943\",\"mqrc\":\"MQRC_2053_Q_FULL\",\"http_status\":503,\"detail\":\"{\\\"error\\\": [{\\n  \\\"msgId\\\": \\\"MQWB0055E\\\",\\n  \\\"action\\\": \\\"Check the mqweb server logs for any additional information. Rectify the problem, which might require operations to be performed on the queue manager, and resubmit the request.\\\",\\n  \\\"completionCode\\\": 2,\\n  \\\"reasonCode\\\": 2053,\\n  \\\"type\\\": \\\"rest\\\",\\n  \\\"message\\\": \\\"MQWB0055E: An internal error occurred while communicating with the queue manager. The root MQ reason code was 2053 : MQRC_Q_FULL.\\\",\\n  \\\"explanation\\\": \\\"The REST API caught an exception when communicating with the queue manager. This might indicate that there was a problem with the queue manager, or the data or a parameter that was passed was incorrect.\\\"\\n}]}\"}\n"
+      },
+      {
+        "time_ns": 1796807331329084265,
+        "service": "go-app",
+        "matches": [
+          "MQRC_2053"
+        ],
+        "line": "{\"time\":\"2026-12-09T09:08:51.328891858Z\",\"level\":\"ERROR\",\"msg\":\"MQ operation failed\",\"event_type\":\"mq_operation_failed\",\"worker_id\":\"producer-3\",\"drug_id\":\"5941\",\"mqrc\":\"MQRC_2053_Q_FULL\",\"http_status\":503,\"detail\":\"{\\\"error\\\": [{\\n  \\\"msgId\\\": \\\"MQWB0055E\\\",\\n  \\\"action\\\": \\\"Check the mqweb server logs for any additional information. Rectify the problem, which might require operations to be performed on the queue manager, and resubmit the request.\\\",\\n  \\\"completionCode\\\": 2,\\n  \\\"reasonCode\\\": 2053,\\n  \\\"type\\\": \\\"rest\\\",\\n  \\\"message\\\": \\\"MQWB0055E: An internal error occurred while communicating with the queue manager. The root MQ reason code was 2053 : MQRC_Q_FULL.\\\",\\n  \\\"explanation\\\": \\\"The REST API caught an exception when communicating with the queue manager. This might indicate that there was a problem with the queue manager, or the data or a parameter that was passed was incorrect.\\\"\\n}]}\"}\n"
+      },
+      {
+        "time_ns": 1796807331149885493,
+        "service": "go-app",
+        "matches": [
+          "MQRC_2053"
+        ],
+        "line": "{\"time\":\"2026-12-09T09:08:51.149709966Z\",\"level\":\"ERROR\",\"msg\":\"MQ operation failed\",\"event_type\":\"mq_operation_failed\",\"worker_id\":\"producer-11\",\"drug_id\":\"5932\",\"mqrc\":\"MQRC_2053_Q_FULL\",\"http_status\":503,\"detail\":\"{\\\"error\\\": [{\\n  \\\"msgId\\\": \\\"MQWB0055E\\\",\\n  \\\"action\\\": \\\"Check the mqweb server logs for any additional information. Rectify the problem, which might require operations to be performed on the queue manager, and resubmit the request.\\\",\\n  \\\"completionCode\\\": 2,\\n  \\\"reasonCode\\\": 2053,\\n  \\\"type\\\": \\\"rest\\\",\\n  \\\"message\\\": \\\"MQWB0055E: An internal error occurred while communicating with the queue manager. The root MQ reason code was 2053 : MQRC_Q_FULL.\\\",\\n  \\\"explanation\\\": \\\"The REST API caught an exception when communicating with the queue manager. This might indicate that there was a problem with the queue manager, or the data or a parameter that was passed was incorrect.\\\"\\n}]}\"}\n"
+      },
+      {
+        "time_ns": 1796807330880090961,
+        "service": "go-app",
+        "matches": [
+          "MQRC_2053"
+        ],
+        "line": "{\"time\":\"2026-12-09T09:08:50.879960957Z\",\"level\":\"ERROR\",\"msg\":\"MQ operation failed\",\"event_type\":\"mq_operation_failed\",\"worker_id\":\"producer-16\",\"drug_id\":\"5922\",\"mqrc\":\"MQRC_2053_Q_FULL\",\"http_status\":503,\"detail\":\"{\\\"error\\\": [{\\n  \\\"msgId\\\": \\\"MQWB0055E\\\",\\n  \\\"action\\\": \\\"Check the mqweb server logs for any additional information. Rectify the problem, which might require operations to be performed on the queue manager, and resubmit the request.\\\",\\n  \\\"completionCode\\\": 2,\\n  \\\"reasonCode\\\": 2053,\\n  \\\"type\\\": \\\"rest\\\",\\n  \\\"message\\\": \\\"MQWB0055E: An internal error occurred while communicating with the queue manager. The root MQ reason code was 2053 : MQRC_Q_FULL.\\\",\\n  \\\"explanation\\\": \\\"The REST API caught an exception when communicating with the queue manager. This might indicate that there was a problem with the queue manager, or the data or a parameter that was passed was incorrect.\\\"\\n}]}\"}\n"
+      },
+      {
+        "time_ns": 1796807330877608295,
+        "service": "go-app",
+        "matches": [
+          "MQRC_2053"
+        ],
+        "line": "{\"time\":\"2026-12-09T09:08:50.877527301Z\",\"level\":\"ERROR\",\"msg\":\"MQ operation failed\",\"event_type\":\"mq_operation_failed\",\"worker_id\":\"producer-2\",\"drug_id\":\"5919\",\"mqrc\":\"MQRC_2053_Q_FULL\",\"http_status\":503,\"detail\":\"{\\\"error\\\": [{\\n  \\\"msgId\\\": \\\"MQWB0055E\\\",\\n  \\\"action\\\": \\\"Check the mqweb server logs for any additional information. Rectify the problem, which might require operations to be performed on the queue manager, and resubmit the request.\\\",\\n  \\\"completionCode\\\": 2,\\n  \\\"reasonCode\\\": 2053,\\n  \\\"type\\\": \\\"rest\\\",\\n  \\\"message\\\": \\\"MQWB0055E: An internal error occurred while communicating with the queue manager. The root MQ reason code was 2053 : MQRC_Q_FULL.\\\",\\n  \\\"explanation\\\": \\\"The REST API caught an exception when communicating with the queue manager. This might indicate that there was a problem with the queue manager, or the data or a parameter that was passed was incorrect.\\\"\\n}]}\"}\n"
+      },
+      {
+        "time_ns": 1796807330877517051,
+        "service": "go-app",
+        "matches": [
+          "MQRC_2053"
+        ],
+        "line": "{\"time\":\"2026-12-09T09:08:50.877339959Z\",\"level\":\"ERROR\",\"msg\":\"MQ operation failed\",\"event_type\":\"mq_operation_failed\",\"worker_id\":\"producer-15\",\"drug_id\":\"5918\",\"mqrc\":\"MQRC_2053_Q_FULL\",\"http_status\":503,\"detail\":\"{\\\"error\\\": [{\\n  \\\"msgId\\\": \\\"MQWB0055E\\\",\\n  \\\"action\\\": \\\"Check the mqweb server logs for any additional information. Rectify the problem, which might require operations to be performed on the queue manager, and resubmit the request.\\\",\\n  \\\"completionCode\\\": 2,\\n  \\\"reasonCode\\\": 2053,\\n  \\\"type\\\": \\\"rest\\\",\\n  \\\"message\\\": \\\"MQWB0055E: An internal error occurred while communicating with the queue manager. The root MQ reason code was 2053 : MQRC_Q_FULL.\\\",\\n  \\\"explanation\\\": \\\"The REST API caught an exception when communicating with the queue manager. This might indicate that there was a problem with the queue manager, or the data or a parameter that was passed was incorrect.\\\"\\n}]}\"}\n"
+      },
+      {
+        "time_ns": 1796807330877461366,
+        "service": "go-app",
+        "matches": [
+          "MQRC_2053"
+        ],
+        "line": "{\"time\":\"2026-12-09T09:08:50.877334817Z\",\"level\":\"ERROR\",\"msg\":\"MQ operation failed\",\"event_type\":\"mq_operation_failed\",\"worker_id\":\"producer-5\",\"drug_id\":\"5920\",\"mqrc\":\"MQRC_2053_Q_FULL\",\"http_status\":503,\"detail\":\"{\\\"error\\\": [{\\n  \\\"msgId\\\": \\\"MQWB0055E\\\",\\n  \\\"action\\\": \\\"Check the mqweb server logs for any additional information. Rectify the problem, which might require operations to be performed on the queue manager, and resubmit the request.\\\",\\n  \\\"completionCode\\\": 2,\\n  \\\"reasonCode\\\": 2053,\\n  \\\"type\\\": \\\"rest\\\",\\n  \\\"message\\\": \\\"MQWB0055E: An internal error occurred while communicating with the queue manager. The root MQ reason code was 2053 : MQRC_Q_FULL.\\\",\\n  \\\"explanation\\\": \\\"The REST API caught an exception when communicating with the queue manager. This might indicate that there was a problem with the queue manager, or the data or a parameter that was passed was incorrect.\\\"\\n}]}\"}\n"
+      },
+      {
+        "time_ns": 1796807330873323986,
+        "service": "go-app",
+        "matches": [
+          "MQRC_2053"
+        ],
+        "line": "{\"time\":\"2026-12-09T09:08:50.873195034Z\",\"level\":\"ERROR\",\"msg\":\"MQ operation failed\",\"event_type\":\"mq_operation_failed\",\"worker_id\":\"producer-13\",\"drug_id\":\"5917\",\"mqrc\":\"MQRC_2053_Q_FULL\",\"http_status\":503,\"detail\":\"{\\\"error\\\": [{\\n  \\\"msgId\\\": \\\"MQWB0055E\\\",\\n  \\\"action\\\": \\\"Check the mqweb server logs for any additional information. Rectify the problem, which might require operations to be performed on the queue manager, and resubmit the request.\\\",\\n  \\\"completionCode\\\": 2,\\n  \\\"reasonCode\\\": 2053,\\n  \\\"type\\\": \\\"rest\\\",\\n  \\\"message\\\": \\\"MQWB0055E: An internal error occurred while communicating with the queue manager. The root MQ reason code was 2053 : MQRC_Q_FULL.\\\",\\n  \\\"explanation\\\": \\\"The REST API caught an exception when communicating with the queue manager. This might indicate that there was a problem with the queue manager, or the data or a parameter that was passed was incorrect.\\\"\\n}]}\"}\n"
+      },
+      {
+        "time_ns": 1796807330827869285,
+        "service": "go-app",
+        "matches": [
+          "MQRC_2053"
+        ],
+        "line": "{\"time\":\"2026-12-09T09:08:50.827784151Z\",\"level\":\"ERROR\",\"msg\":\"MQ operation failed\",\"event_type\":\"mq_operation_failed\",\"worker_id\":\"producer-4\",\"drug_id\":\"5915\",\"mqrc\":\"MQRC_2053_Q_FULL\",\"http_status\":503,\"detail\":\"{\\\"error\\\": [{\\n  \\\"msgId\\\": \\\"MQWB0055E\\\",\\n  \\\"action\\\": \\\"Check the mqweb server logs for any additional information. Rectify the problem, which might require operations to be performed on the queue manager, and resubmit the request.\\\",\\n  \\\"completionCode\\\": 2,\\n  \\\"reasonCode\\\": 2053,\\n  \\\"type\\\": \\\"rest\\\",\\n  \\\"message\\\": \\\"MQWB0055E: An internal error occurred while communicating with the queue manager. The root MQ reason code was 2053 : MQRC_Q_FULL.\\\",\\n  \\\"explanation\\\": \\\"The REST API caught an exception when communicating with the queue manager. This might indicate that there was a problem with the queue manager, or the data or a parameter that was passed was incorrect.\\\"\\n}]}\"}\n"
+      },
+      {
+        "time_ns": 1796807330827784211,
+        "service": "go-app",
+        "matches": [
+          "MQRC_2053"
+        ],
+        "line": "{\"time\":\"2026-12-09T09:08:50.827613269Z\",\"level\":\"ERROR\",\"msg\":\"MQ operation failed\",\"event_type\":\"mq_operation_failed\",\"worker_id\":\"producer-9\",\"drug_id\":\"5911\",\"mqrc\":\"MQRC_2053_Q_FULL\",\"http_status\":503,\"detail\":\"{\\\"error\\\": [{\\n  \\\"msgId\\\": \\\"MQWB0055E\\\",\\n  \\\"action\\\": \\\"Check the mqweb server logs for any additional information. Rectify the problem, which might require operations to be performed on the queue manager, and resubmit the request.\\\",\\n  \\\"completionCode\\\": 2,\\n  \\\"reasonCode\\\": 2053,\\n  \\\"type\\\": \\\"rest\\\",\\n  \\\"message\\\": \\\"MQWB0055E: An internal error occurred while communicating with the queue manager. The root MQ reason code was 2053 : MQRC_Q_FULL.\\\",\\n  \\\"explanation\\\": \\\"The REST API caught an exception when communicating with the queue manager. This might indicate that there was a problem with the queue manager, or the data or a parameter that was passed was incorrect.\\\"\\n}]}\"}\n"
+      },
+      {
+        "time_ns": 1796807330827767455,
+        "service": "go-app",
+        "matches": [
+          "MQRC_2053"
+        ],
+        "line": "{\"time\":\"2026-12-09T09:08:50.827596103Z\",\"level\":\"ERROR\",\"msg\":\"MQ operation failed\",\"event_type\":\"mq_operation_failed\",\"worker_id\":\"producer-8\",\"drug_id\":\"5908\",\"mqrc\":\"MQRC_2053_Q_FULL\",\"http_status\":503,\"detail\":\"{\\\"error\\\": [{\\n  \\\"msgId\\\": \\\"MQWB0055E\\\",\\n  \\\"action\\\": \\\"Check the mqweb server logs for any additional information. Rectify the problem, which might require operations to be performed on the queue manager, and resubmit the request.\\\",\\n  \\\"completionCode\\\": 2,\\n  \\\"reasonCode\\\": 2053,\\n  \\\"type\\\": \\\"rest\\\",\\n  \\\"message\\\": \\\"MQWB0055E: An internal error occurred while communicating with the queue manager. The root MQ reason code was 2053 : MQRC_Q_FULL.\\\",\\n  \\\"explanation\\\": \\\"The REST API caught an exception when communicating with the queue manager. This might indicate that there was a problem with the queue manager, or the data or a parameter that was passed was incorrect.\\\"\\n}]}\"}\n"
+      },
+      {
+        "time_ns": 1796807330827718744,
+        "service": "go-app",
+        "matches": [
+          "MQRC_2053"
+        ],
+        "line": "{\"time\":\"2026-12-09T09:08:50.827578215Z\",\"level\":\"ERROR\",\"msg\":\"MQ operation failed\",\"event_type\":\"mq_operation_failed\",\"worker_id\":\"producer-14\",\"drug_id\":\"5916\",\"mqrc\":\"MQRC_2053_Q_FULL\",\"http_status\":503,\"detail\":\"{\\\"error\\\": [{\\n  \\\"msgId\\\": \\\"MQWB0055E\\\",\\n  \\\"action\\\": \\\"Check the mqweb server logs for any additional information. Rectify the problem, which might require operations to be performed on the queue manager, and resubmit the request.\\\",\\n  \\\"completionCode\\\": 2,\\n  \\\"reasonCode\\\": 2053,\\n  \\\"type\\\": \\\"rest\\\",\\n  \\\"message\\\": \\\"MQWB0055E: An internal error occurred while communicating with the queue manager. The root MQ reason code was 2053 : MQRC_Q_FULL.\\\",\\n  \\\"explanation\\\": \\\"The REST API caught an exception when communicating with the queue manager. This might indicate that there was a problem with the queue manager, or the data or a parameter that was passed was incorrect.\\\"\\n}]}\"}\n"
+      },
+      {
+        "time_ns": 1796807330827447649,
+        "service": "go-app",
+        "matches": [
+          "MQRC_2053"
+        ],
+        "line": "{\"time\":\"2026-12-09T09:08:50.827269633Z\",\"level\":\"ERROR\",\"msg\":\"MQ operation failed\",\"event_type\":\"mq_operation_failed\",\"worker_id\":\"producer-1\",\"drug_id\":\"5912\",\"mqrc\":\"MQRC_2053_Q_FULL\",\"http_status\":503,\"detail\":\"{\\\"error\\\": [{\\n  \\\"msgId\\\": \\\"MQWB0055E\\\",\\n  \\\"action\\\": \\\"Check the mqweb server logs for any additional information. Rectify the problem, which might require operations to be performed on the queue manager, and resubmit the request.\\\",\\n  \\\"completionCode\\\": 2,\\n  \\\"reasonCode\\\": 2053,\\n  \\\"type\\\": \\\"rest\\\",\\n  \\\"message\\\": \\\"MQWB0055E: An internal error occurred while communicating with the queue manager. The root MQ reason code was 2053 : MQRC_Q_FULL.\\\",\\n  \\\"explanation\\\": \\\"The REST API caught an exception when communicating with the queue manager. This might indicate that there was a problem with the queue manager, or the data or a parameter that was passed was incorrect.\\\"\\n}]}\"}\n"
+      },
+      {
+        "time_ns": 1796807330826343898,
+        "service": "go-app",
+        "matches": [
+          "MQRC_2053"
+        ],
+        "line": "{\"time\":\"2026-12-09T09:08:50.826095672Z\",\"level\":\"ERROR\",\"msg\":\"MQ operation failed\",\"event_type\":\"mq_operation_failed\",\"worker_id\":\"producer-7\",\"drug_id\":\"5910\",\"mqrc\":\"MQRC_2053_Q_FULL\",\"http_status\":503,\"detail\":\"{\\\"error\\\": [{\\n  \\\"msgId\\\": \\\"MQWB0055E\\\",\\n  \\\"action\\\": \\\"Check the mqweb server logs for any additional information. Rectify the problem, which might require operations to be performed on the queue manager, and resubmit the request.\\\",\\n  \\\"completionCode\\\": 2,\\n  \\\"reasonCode\\\": 2053,\\n  \\\"type\\\": \\\"rest\\\",\\n  \\\"message\\\": \\\"MQWB0055E: An internal error occurred while communicating with the queue manager. The root MQ reason code was 2053 : MQRC_Q_FULL.\\\",\\n  \\\"explanation\\\": \\\"The REST API caught an exception when communicating with the queue manager. This might indicate that there was a problem with the queue manager, or the data or a parameter that was passed was incorrect.\\\"\\n}]}\"}\n"
+      },
+      {
+        "time_ns": 1796807330825890285,
+        "service": "go-app",
+        "matches": [
+          "MQRC_2053"
+        ],
+        "line": "{\"time\":\"2026-12-09T09:08:50.825471695Z\",\"level\":\"ERROR\",\"msg\":\"MQ operation failed\",\"event_type\":\"mq_operation_failed\",\"worker_id\":\"producer-3\",\"drug_id\":\"5907\",\"mqrc\":\"MQRC_2053_Q_FULL\",\"http_status\":503,\"detail\":\"{\\\"error\\\": [{\\n  \\\"msgId\\\": \\\"MQWB0055E\\\",\\n  \\\"action\\\": \\\"Check the mqweb server logs for any additional information. Rectify the problem, which might require operations to be performed on the queue manager, and resubmit the request.\\\",\\n  \\\"completionCode\\\": 2,\\n  \\\"reasonCode\\\": 2053,\\n  \\\"type\\\": \\\"rest\\\",\\n  \\\"message\\\": \\\"MQWB0055E: An internal error occurred while communicating with the queue manager. The root MQ reason code was 2053 : MQRC_Q_FULL.\\\",\\n  \\\"explanation\\\": \\\"The REST API caught an exception when communicating with the queue manager. This might indicate that there was a problem with the queue manager, or the data or a parameter that was passed was incorrect.\\\"\\n}]}\"}\n"
+      },
+      {
+        "time_ns": 1796807330825520661,
+        "service": "go-app",
+        "matches": [
+          "MQRC_2053"
+        ],
+        "line": "{\"time\":\"2026-12-09T09:08:50.825317112Z\",\"level\":\"ERROR\",\"msg\":\"MQ operation failed\",\"event_type\":\"mq_operation_failed\",\"worker_id\":\"producer-10\",\"drug_id\":\"5904\",\"mqrc\":\"MQRC_2053_Q_FULL\",\"http_status\":503,\"detail\":\"{\\\"error\\\": [{\\n  \\\"msgId\\\": \\\"MQWB0055E\\\",\\n  \\\"action\\\": \\\"Check the mqweb server logs for any additional information. Rectify the problem, which might require operations to be performed on the queue manager, and resubmit the request.\\\",\\n  \\\"completionCode\\\": 2,\\n  \\\"reasonCode\\\": 2053,\\n  \\\"type\\\": \\\"rest\\\",\\n  \\\"message\\\": \\\"MQWB0055E: An internal error occurred while communicating with the queue manager. The root MQ reason code was 2053 : MQRC_Q_FULL.\\\",\\n  \\\"explanation\\\": \\\"The REST API caught an exception when communicating with the queue manager. This might indicate that there was a problem with the queue manager, or the data or a parameter that was passed was incorrect.\\\"\\n}]}\"}\n"
+      },
+      {
+        "time_ns": 1796807330546877143,
+        "service": "go-app",
+        "matches": [
+          "MQRC_2053"
+        ],
+        "line": "{\"time\":\"2026-12-09T09:08:50.546651643Z\",\"level\":\"ERROR\",\"msg\":\"MQ operation failed\",\"event_type\":\"mq_operation_failed\",\"worker_id\":\"producer-12\",\"drug_id\":\"5896\",\"mqrc\":\"MQRC_2053_Q_FULL\",\"http_status\":503,\"detail\":\"{\\\"error\\\": [{\\n  \\\"msgId\\\": \\\"MQWB0055E\\\",\\n  \\\"action\\\": \\\"Check the mqweb server logs for any additional information. Rectify the problem, which might require operations to be performed on the queue manager, and resubmit the request.\\\",\\n  \\\"completionCode\\\": 2,\\n  \\\"reasonCode\\\": 2053,\\n  \\\"type\\\": \\\"rest\\\",\\n  \\\"message\\\": \\\"MQWB0055E: An internal error occurred while communicating with the queue manager. The root MQ reason code was 2053 : MQRC_Q_FULL.\\\",\\n  \\\"explanation\\\": \\\"The REST API caught an exception when communicating with the queue manager. This might indicate that there was a problem with the queue manager, or the data or a parameter that was passed was incorrect.\\\"\\n}]}\"}\n"
+      },
+      {
+        "time_ns": 1796807330480034314,
+        "service": "go-app",
+        "matches": [
+          "MQRC_2053"
+        ],
+        "line": "{\"time\":\"2026-12-09T09:08:50.479813397Z\",\"level\":\"ERROR\",\"msg\":\"MQ operation failed\",\"event_type\":\"mq_operation_failed\",\"worker_id\":\"producer-11\",\"drug_id\":\"5893\",\"mqrc\":\"MQRC_2053_Q_FULL\",\"http_status\":503,\"detail\":\"{\\\"error\\\": [{\\n  \\\"msgId\\\": \\\"MQWB0055E\\\",\\n  \\\"action\\\": \\\"Check the mqweb server logs for any additional information. Rectify the problem, which might require operations to be performed on the queue manager, and resubmit the request.\\\",\\n  \\\"completionCode\\\": 2,\\n  \\\"reasonCode\\\": 2053,\\n  \\\"type\\\": \\\"rest\\\",\\n  \\\"message\\\": \\\"MQWB0055E: An internal error occurred while communicating with the queue manager. The root MQ reason code was 2053 : MQRC_Q_FULL.\\\",\\n  \\\"explanation\\\": \\\"The REST API caught an exception when communicating with the queue manager. This might indicate that there was a problem with the queue manager, or the data or a parameter that was passed was incorrect.\\\"\\n}]}\"}\n"
+      },
+      {
+        "time_ns": 1796807330370719606,
+        "service": "go-app",
+        "matches": [
+          "MQRC_2053"
+        ],
+        "line": "{\"time\":\"2026-12-09T09:08:50.370485676Z\",\"level\":\"ERROR\",\"msg\":\"MQ operation failed\",\"event_type\":\"mq_operation_failed\",\"worker_id\":\"producer-13\",\"drug_id\":\"5888\",\"mqrc\":\"MQRC_2053_Q_FULL\",\"http_status\":503,\"detail\":\"{\\\"error\\\": [{\\n  \\\"msgId\\\": \\\"MQWB0055E\\\",\\n  \\\"action\\\": \\\"Check the mqweb server logs for any additional information. Rectify the problem, which might require operations to be performed on the queue manager, and resubmit the request.\\\",\\n  \\\"completionCode\\\": 2,\\n  \\\"reasonCode\\\": 2053,\\n  \\\"type\\\": \\\"rest\\\",\\n  \\\"message\\\": \\\"MQWB0055E: An internal error occurred while communicating with the queue manager. The root MQ reason code was 2053 : MQRC_Q_FULL.\\\",\\n  \\\"explanation\\\": \\\"The REST API caught an exception when communicating with the queue manager. This might indicate that there was a problem with the queue manager, or the data or a parameter that was passed was incorrect.\\\"\\n}]}\"}\n"
+      },
+      {
+        "time_ns": 1796807330319366308,
+        "service": "go-app",
+        "matches": [
+          "MQRC_2053"
+        ],
+        "line": "{\"time\":\"2026-12-09T09:08:50.319209524Z\",\"level\":\"ERROR\",\"msg\":\"MQ operation failed\",\"event_type\":\"mq_operation_failed\",\"worker_id\":\"producer-4\",\"drug_id\":\"5883\",\"mqrc\":\"MQRC_2053_Q_FULL\",\"http_status\":503,\"detail\":\"{\\\"error\\\": [{\\n  \\\"msgId\\\": \\\"MQWB0055E\\\",\\n  \\\"action\\\": \\\"Check the mqweb server logs for any additional information. Rectify the problem, which might require operations to be performed on the queue manager, and resubmit the request.\\\",\\n  \\\"completionCode\\\": 2,\\n  \\\"reasonCode\\\": 2053,\\n  \\\"type\\\": \\\"rest\\\",\\n  \\\"message\\\": \\\"MQWB0055E: An internal error occurred while communicating with the queue manager. The root MQ reason code was 2053 : MQRC_Q_FULL.\\\",\\n  \\\"explanation\\\": \\\"The REST API caught an exception when communicating with the queue manager. This might indicate that there was a problem with the queue manager, or the data or a parameter that was passed was incorrect.\\\"\\n}]}\"}\n"
+      },
+      {
+        "time_ns": 1796807330319313289,
+        "service": "go-app",
+        "matches": [
+          "MQRC_2053"
+        ],
+        "line": "{\"time\":\"2026-12-09T09:08:50.319210781Z\",\"level\":\"ERROR\",\"msg\":\"MQ operation failed\",\"event_type\":\"mq_operation_failed\",\"worker_id\":\"producer-16\",\"drug_id\":\"5884\",\"mqrc\":\"MQRC_2053_Q_FULL\",\"http_status\":503,\"detail\":\"{\\\"error\\\": [{\\n  \\\"msgId\\\": \\\"MQWB0055E\\\",\\n  \\\"action\\\": \\\"Check the mqweb server logs for any additional information. Rectify the problem, which might require operations to be performed on the queue manager, and resubmit the request.\\\",\\n  \\\"completionCode\\\": 2,\\n  \\\"reasonCode\\\": 2053,\\n  \\\"type\\\": \\\"rest\\\",\\n  \\\"message\\\": \\\"MQWB0055E: An internal error occurred while communicating with the queue manager. The root MQ reason code was 2053 : MQRC_Q_FULL.\\\",\\n  \\\"explanation\\\": \\\"The REST API caught an exception when communicating with the queue manager. This might indicate that there was a problem with the queue manager, or the data or a parameter that was passed was incorrect.\\\"\\n}]}\"}\n"
+      },
+      {
+        "time_ns": 1796807330318642836,
+        "service": "go-app",
+        "matches": [
+          "MQRC_2053"
+        ],
+        "line": "{\"time\":\"2026-12-09T09:08:50.318558107Z\",\"level\":\"ERROR\",\"msg\":\"MQ operation failed\",\"event_type\":\"mq_operation_failed\",\"worker_id\":\"producer-6\",\"drug_id\":\"5885\",\"mqrc\":\"MQRC_2053_Q_FULL\",\"http_status\":503,\"detail\":\"{\\\"error\\\": [{\\n  \\\"msgId\\\": \\\"MQWB0055E\\\",\\n  \\\"action\\\": \\\"Check the mqweb server logs for any additional information. Rectify the problem, which might require operations to be performed on the queue manager, and resubmit the request.\\\",\\n  \\\"completionCode\\\": 2,\\n  \\\"reasonCode\\\": 2053,\\n  \\\"type\\\": \\\"rest\\\",\\n  \\\"message\\\": \\\"MQWB0055E: An internal error occurred while communicating with the queue manager. The root MQ reason code was 2053 : MQRC_Q_FULL.\\\",\\n  \\\"explanation\\\": \\\"The REST API caught an exception when communicating with the queue manager. This might indicate that there was a problem with the queue manager, or the data or a parameter that was passed was incorrect.\\\"\\n}]}\"}\n"
+      },
+      {
+        "time_ns": 1796807330317918793,
+        "service": "go-app",
+        "matches": [
+          "MQRC_2053"
+        ],
+        "line": "{\"time\":\"2026-12-09T09:08:50.317694023Z\",\"level\":\"ERROR\",\"msg\":\"MQ operation failed\",\"event_type\":\"mq_operation_failed\",\"worker_id\":\"producer-7\",\"drug_id\":\"5882\",\"mqrc\":\"MQRC_2053_Q_FULL\",\"http_status\":503,\"detail\":\"{\\\"error\\\": [{\\n  \\\"msgId\\\": \\\"MQWB0055E\\\",\\n  \\\"action\\\": \\\"Check the mqweb server logs for any additional information. Rectify the problem, which might require operations to be performed on the queue manager, and resubmit the request.\\\",\\n  \\\"completionCode\\\": 2,\\n  \\\"reasonCode\\\": 2053,\\n  \\\"type\\\": \\\"rest\\\",\\n  \\\"message\\\": \\\"MQWB0055E: An internal error occurred while communicating with the queue manager. The root MQ reason code was 2053 : MQRC_Q_FULL.\\\",\\n  \\\"explanation\\\": \\\"The REST API caught an exception when communicating with the queue manager. This might indicate that there was a problem with the queue manager, or the data or a parameter that was passed was incorrect.\\\"\\n}]}\"}\n"
+      },
+      {
+        "time_ns": 1796807330317901347,
+        "service": "go-app",
+        "matches": [
+          "MQRC_2053"
+        ],
+        "line": "{\"time\":\"2026-12-09T09:08:50.317609873Z\",\"level\":\"ERROR\",\"msg\":\"MQ operation failed\",\"event_type\":\"mq_operation_failed\",\"worker_id\":\"producer-2\",\"drug_id\":\"5877\",\"mqrc\":\"MQRC_2053_Q_FULL\",\"http_status\":503,\"detail\":\"{\\\"error\\\": [{\\n  \\\"msgId\\\": \\\"MQWB0055E\\\",\\n  \\\"action\\\": \\\"Check the mqweb server logs for any additional information. Rectify the problem, which might require operations to be performed on the queue manager, and resubmit the request.\\\",\\n  \\\"completionCode\\\": 2,\\n  \\\"reasonCode\\\": 2053,\\n  \\\"type\\\": \\\"rest\\\",\\n  \\\"message\\\": \\\"MQWB0055E: An internal error occurred while communicating with the queue manager. The root MQ reason code was 2053 : MQRC_Q_FULL.\\\",\\n  \\\"explanation\\\": \\\"The REST API caught an exception when communicating with the queue manager. This might indicate that there was a problem with the queue manager, or the data or a parameter that was passed was incorrect.\\\"\\n}]}\"}\n"
+      },
+      {
+        "time_ns": 1796807330317891157,
+        "service": "go-app",
+        "matches": [
+          "MQRC_2053"
+        ],
+        "line": "{\"time\":\"2026-12-09T09:08:50.317576461Z\",\"level\":\"ERROR\",\"msg\":\"MQ operation failed\",\"event_type\":\"mq_operation_failed\",\"worker_id\":\"producer-1\",\"drug_id\":\"5876\",\"mqrc\":\"MQRC_2053_Q_FULL\",\"http_status\":503,\"detail\":\"{\\\"error\\\": [{\\n  \\\"msgId\\\": \\\"MQWB0055E\\\",\\n  \\\"action\\\": \\\"Check the mqweb server logs for any additional information. Rectify the problem, which might require operations to be performed on the queue manager, and resubmit the request.\\\",\\n  \\\"completionCode\\\": 2,\\n  \\\"reasonCode\\\": 2053,\\n  \\\"type\\\": \\\"rest\\\",\\n  \\\"message\\\": \\\"MQWB0055E: An internal error occurred while communicating with the queue manager. The root MQ reason code was 2053 : MQRC_Q_FULL.\\\",\\n  \\\"explanation\\\": \\\"The REST API caught an exception when communicating with the queue manager. This might indicate that there was a problem with the queue manager, or the data or a parameter that was passed was incorrect.\\\"\\n}]}\"}\n"
+      },
+      {
+        "time_ns": 1796807330317875196,
+        "service": "go-app",
+        "matches": [
+          "MQRC_2053"
+        ],
+        "line": "{\"time\":\"2026-12-09T09:08:50.317526995Z\",\"level\":\"ERROR\",\"msg\":\"MQ operation failed\",\"event_type\":\"mq_operation_failed\",\"worker_id\":\"producer-9\",\"drug_id\":\"5879\",\"mqrc\":\"MQRC_2053_Q_FULL\",\"http_status\":503,\"detail\":\"{\\\"error\\\": [{\\n  \\\"msgId\\\": \\\"MQWB0055E\\\",\\n  \\\"action\\\": \\\"Check the mqweb server logs for any additional information. Rectify the problem, which might require operations to be performed on the queue manager, and resubmit the request.\\\",\\n  \\\"completionCode\\\": 2,\\n  \\\"reasonCode\\\": 2053,\\n  \\\"type\\\": \\\"rest\\\",\\n  \\\"message\\\": \\\"MQWB0055E: An internal error occurred while communicating with the queue manager. The root MQ reason code was 2053 : MQRC_Q_FULL.\\\",\\n  \\\"explanation\\\": \\\"The REST API caught an exception when communicating with the queue manager. This might indicate that there was a problem with the queue manager, or the data or a parameter that was passed was incorrect.\\\"\\n}]}\"}\n"
+      },
+      {
+        "time_ns": 1796807330317854284,
+        "service": "go-app",
+        "matches": [
+          "MQRC_2053"
+        ],
+        "line": "{\"time\":\"2026-12-09T09:08:50.317339527Z\",\"level\":\"ERROR\",\"msg\":\"MQ operation failed\",\"event_type\":\"mq_operation_failed\",\"worker_id\":\"producer-5\",\"drug_id\":\"5878\",\"mqrc\":\"MQRC_2053_Q_FULL\",\"http_status\":503,\"detail\":\"{\\\"error\\\": [{\\n  \\\"msgId\\\": \\\"MQWB0055E\\\",\\n  \\\"action\\\": \\\"Check the mqweb server logs for any additional information. Rectify the problem, which might require operations to be performed on the queue manager, and resubmit the request.\\\",\\n  \\\"completionCode\\\": 2,\\n  \\\"reasonCode\\\": 2053,\\n  \\\"type\\\": \\\"rest\\\",\\n  \\\"message\\\": \\\"MQWB0055E: An internal error occurred while communicating with the queue manager. The root MQ reason code was 2053 : MQRC_Q_FULL.\\\",\\n  \\\"explanation\\\": \\\"The REST API caught an exception when communicating with the queue manager. This might indicate that there was a problem with the queue manager, or the data or a parameter that was passed was incorrect.\\\"\\n}]}\"}\n"
+      },
+      {
+        "time_ns": 1796807330317784990,
+        "service": "go-app",
+        "matches": [
+          "MQRC_2053"
+        ],
+        "line": "{\"time\":\"2026-12-09T09:08:50.317317803Z\",\"level\":\"ERROR\",\"msg\":\"MQ operation failed\",\"event_type\":\"mq_operation_failed\",\"worker_id\":\"producer-8\",\"drug_id\":\"5881\",\"mqrc\":\"MQRC_2053_Q_FULL\",\"http_status\":503,\"detail\":\"{\\\"error\\\": [{\\n  \\\"msgId\\\": \\\"MQWB0055E\\\",\\n  \\\"action\\\": \\\"Check the mqweb server logs for any additional information. Rectify the problem, which might require operations to be performed on the queue manager, and resubmit the request.\\\",\\n  \\\"completionCode\\\": 2,\\n  \\\"reasonCode\\\": 2053,\\n  \\\"type\\\": \\\"rest\\\",\\n  \\\"message\\\": \\\"MQWB0055E: An internal error occurred while communicating with the queue manager. The root MQ reason code was 2053 : MQRC_Q_FULL.\\\",\\n  \\\"explanation\\\": \\\"The REST API caught an exception when communicating with the queue manager. This might indicate that there was a problem with the queue manager, or the data or a parameter that was passed was incorrect.\\\"\\n}]}\"}\n"
+      },
+      {
+        "time_ns": 1796807330317540168,
+        "service": "go-app",
+        "matches": [
+          "MQRC_2053"
+        ],
+        "line": "{\"time\":\"2026-12-09T09:08:50.317261303Z\",\"level\":\"ERROR\",\"msg\":\"MQ operation failed\",\"event_type\":\"mq_operation_failed\",\"worker_id\":\"producer-3\",\"drug_id\":\"5880\",\"mqrc\":\"MQRC_2053_Q_FULL\",\"http_status\":503,\"detail\":\"{\\\"error\\\": [{\\n  \\\"msgId\\\": \\\"MQWB0055E\\\",\\n  \\\"action\\\": \\\"Check the mqweb server logs for any additional information. Rectify the problem, which might require operations to be performed on the queue manager, and resubmit the request.\\\",\\n  \\\"completionCode\\\": 2,\\n  \\\"reasonCode\\\": 2053,\\n  \\\"type\\\": \\\"rest\\\",\\n  \\\"message\\\": \\\"MQWB0055E: An internal error occurred while communicating with the queue manager. The root MQ reason code was 2053 : MQRC_Q_FULL.\\\",\\n  \\\"explanation\\\": \\\"The REST API caught an exception when communicating with the queue manager. This might indicate that there was a problem with the queue manager, or the data or a parameter that was passed was incorrect.\\\"\\n}]}\"}\n"
+      },
+      {
+        "time_ns": 1796807330261247630,
+        "service": "go-app",
+        "matches": [
+          "MQRC_2053"
+        ],
+        "line": "{\"time\":\"2026-12-09T09:08:50.261120376Z\",\"level\":\"ERROR\",\"msg\":\"MQ operation failed\",\"event_type\":\"mq_operation_failed\",\"worker_id\":\"producer-10\",\"drug_id\":\"5872\",\"mqrc\":\"MQRC_2053_Q_FULL\",\"http_status\":503,\"detail\":\"{\\\"error\\\": [{\\n  \\\"msgId\\\": \\\"MQWB0055E\\\",\\n  \\\"action\\\": \\\"Check the mqweb server logs for any additional information. Rectify the problem, which might require operations to be performed on the queue manager, and resubmit the request.\\\",\\n  \\\"completionCode\\\": 2,\\n  \\\"reasonCode\\\": 2053,\\n  \\\"type\\\": \\\"rest\\\",\\n  \\\"message\\\": \\\"MQWB0055E: An internal error occurred while communicating with the queue manager. The root MQ reason code was 2053 : MQRC_Q_FULL.\\\",\\n  \\\"explanation\\\": \\\"The REST API caught an exception when communicating with the queue manager. This might indicate that there was a problem with the queue manager, or the data or a parameter that was passed was incorrect.\\\"\\n}]}\"}\n"
+      },
+      {
+        "time_ns": 1796807330261077926,
+        "service": "go-app",
+        "matches": [
+          "MQRC_2053"
+        ],
+        "line": "{\"time\":\"2026-12-09T09:08:50.260916074Z\",\"level\":\"ERROR\",\"msg\":\"MQ operation failed\",\"event_type\":\"mq_operation_failed\",\"worker_id\":\"producer-15\",\"drug_id\":\"5873\",\"mqrc\":\"MQRC_2053_Q_FULL\",\"http_status\":503,\"detail\":\"{\\\"error\\\": [{\\n  \\\"msgId\\\": \\\"MQWB0055E\\\",\\n  \\\"action\\\": \\\"Check the mqweb server logs for any additional information. Rectify the problem, which might require operations to be performed on the queue manager, and resubmit the request.\\\",\\n  \\\"completionCode\\\": 2,\\n  \\\"reasonCode\\\": 2053,\\n  \\\"type\\\": \\\"rest\\\",\\n  \\\"message\\\": \\\"MQWB0055E: An internal error occurred while communicating with the queue manager. The root MQ reason code was 2053 : MQRC_Q_FULL.\\\",\\n  \\\"explanation\\\": \\\"The REST API caught an exception when communicating with the queue manager. This might indicate that there was a problem with the queue manager, or the data or a parameter that was passed was incorrect.\\\"\\n}]}\"}\n"
+      }
+    ]
+  },
+  "after": {
+    "observed_at": "2026-12-09T09:09:23.882285+00:00",
+    "metrics": {
+      "app_up": 1.0,
+      "mq_up": 1.0,
+      "probe": 1.0,
+      "depth": 2856.0,
+      "max_depth": 5000.0,
+      "backlog_delta": -356.0,
+      "backlog_floor": 2856.0,
+      "memory_ratio": 0.6433614095052084,
+      "stress": 0.0,
+      "revision": 3.0,
+      "received": 2795.0,
+      "receive_rate": 71.72855142990467,
+      "consumers": 4.0,
+      "full_rate": 0.0,
+      "connection_rate": 0.0,
+      "log_error_rate": 0.0
+    },
+    "logs": []
+  },
+  "signature": "MQRC_2053",
+  "source": "deterministic_fallback",
+  "action": {
+    "tool": "heal",
+    "arguments": {},
+    "response": {
+      "mode": "healed",
+      "producers": 0,
+      "consumers": 4,
+      "revision": 3
+    }
+  },
+  "outcome": "unverified",
+  "verification": "Recovery criteria were not met within 30 seconds. Escalate to an operator."
+}

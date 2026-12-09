@@ -1,0 +1,2 @@
+* Reconcile the developer queue on each broker start without redefining it.
+ALTER QLOCAL('DEV.QUEUE.1') MAXDEPTH(100)

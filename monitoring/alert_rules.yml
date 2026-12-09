@@ -1,0 +1,17 @@
+groups:
+  - name: ibm-mq-pharma
+    rules:
+      - alert: QueueOverflowCritical
+        expr: (mq_queue_depth / mq_queue_max_depth >= 0.95) and (mq_queue_probe_success == 1)
+        for: 15s
+        labels: {severity: critical}
+        annotations:
+          summary: "IBM MQ queue is at or above 95% capacity"
+          description: "Queue utilization on {{ $labels.instance }} is {{ $value | humanizePercentage }}."
+      - alert: MQMemoryPressureHigh
+        expr: mq_container_memory_usage_bytes / mq_container_memory_limit_bytes >= 0.85
+        for: 30s
+        labels: {severity: warning}
+        annotations:
+          summary: "IBM MQ container is at or above 85% of its memory limit"
+          description: "Measured cgroup memory utilization on {{ $labels.instance }} is {{ $value | humanizePercentage }}."
