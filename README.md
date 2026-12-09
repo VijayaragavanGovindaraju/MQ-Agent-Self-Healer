@@ -1,15 +1,17 @@
 <div align="center">
 
-[![Typing SVG](https://demolab.com)](https://git.io)
+<img src="https://readme-typing-svg.https://demolab.com" alt="Typing SVG" />
 
-![IBM MQ](https://shields.io)
-![Golang](https://shields.io)
-![Prometheus](https://shields.io)
-![Grafana](https://shields.io)
-![LangGraph](https://shields.io)
-![Playwright](https://shields.io)
+<p>
+  <img src="https://img.shields.io/badge/IBM_MQ-9.4_Advanced-052ADA?style=for-the-badge&logo=ibm&logoColor=white" alt="IBM MQ" />
+  <img src="https://img.shields.io/badge/Golang-1.22-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Golang" />
+  <img src="https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white" alt="Prometheus" />
+  <img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white" alt="Grafana" />
+  <img src="https://img.shields.io/badge/LangGraph-AI_SRE-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangGraph" />
+  <img src="https://img.shields.io/badge/Playwright-E2E-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" alt="Playwright" />
+</p>
 
-**An end-to-end distributed messaging observability, chaos engineering, and autonomous self-healing platform built on IBM MQ, Golang, Prometheus, Grafana, Loki, Playwright, and LangGraph.**
+<p><strong>An end-to-end distributed messaging observability, chaos engineering, and autonomous self-healing platform built on IBM MQ, Golang, Prometheus, Grafana, Loki, Playwright, and LangGraph.</strong></p>
 
 </div>
 
@@ -19,20 +21,25 @@
 
 ```mermaid
 flowchart LR
-    CSV[(Kaggle Pharma Dataset\n253,973 Records)] --> GO[Golang Producer & Consumer\nConcurrent Workers :8080]
-    GO -->|REST Messaging| MQ[[IBM MQ QM1\nDEV.QUEUE.1 :9443]]
-    MQ -->|Drain / Consume| GO
-    
-    GO -->|/metrics| PROM[Prometheus :9091\nAlert Rules]
-    MQ -->|/metrics| PROM
-    GO & MQ -->|Docker Logs| TAIL[Promtail] --> LOKI[Loki :3101]
-    
-    PROM & LOKI --> GRAF[Grafana Dashboard :3000]
-    PROM & LOKI --> AGENT{LangGraph + Groq\nAI SRE Agent}
-    AGENT -->|Prompt Inventory| INV[(prompt_inventory.json)]
-    AGENT -->|POST /heal & /scale| GO
-    AGENT -->|Traces| SMITH[LangSmith Tracing]
-    PW[Playwright E2E Suite] -.->|Validates & Captures| MQ & GRAF
+    CSV[("Kaggle Pharma Dataset<br/>253,973 Records")] --> GO["Golang Producer & Consumer<br/>Concurrent Workers :8080"]
+    GO -->|"REST Messaging"| MQ[["IBM MQ QM1<br/>DEV.QUEUE.1 :9443"]]
+    MQ -->|"Drain / Consume"| GO
+
+    GO -->|"/metrics"| PROM["Prometheus :9091<br/>Alert Rules"]
+    MQ -->|"/metrics"| PROM
+    GO -->|"Container Logs"| TAIL["Promtail"]
+    MQ -->|"Container Logs"| TAIL
+    TAIL --> LOKI["Loki :3101"]
+
+    PROM --> GRAF["Grafana Dashboard :3000"]
+    LOKI --> GRAF
+    PROM --> AGENT{"LangGraph + Groq<br/>AI SRE Agent"}
+    LOKI --> AGENT
+    AGENT -->|"Prompt Inventory"| INV[("prompt_inventory.json")]
+    AGENT -->|"POST /heal & /scale"| GO
+    AGENT -->|"Traces"| SMITH["LangSmith Tracing"]
+    PW["Playwright E2E Suite"] -.->|"Validates & Captures"| MQ
+    PW -.->|"Validates & Captures"| GRAF
 ```
 
 ---
@@ -51,7 +58,7 @@ flowchart LR
 ## Project Structure
 
 ```text
-ibm-mq-project/
+ibm-mq-autonomous-sre/
 ├── docker-compose.yml          # Full 6-service stack (IBM MQ, Go App, Prometheus, Loki, Promtail, Grafana)
 ├── mq-config/                  # IBM MQ MQSC queue & channel definitions
 ├── go-app/                     # Golang concurrent Pharma producer, consumer & control APIs
@@ -93,7 +100,10 @@ curl -X POST "http://localhost:8080/scale?producers=1&consumers=4"
 ```
 
 ### 4. Service Endpoints
-* **Grafana Dashboards:** `http://localhost:3000` (`admin` / `admin`)
-* **IBM MQ Web Console:** `https://localhost:9443/ibmmq/console/` (`admin` / `passw0rd`)
-* **Prometheus Targets & Alerts:** `http://localhost:9091`
-* **Golang Control & Metrics API:** `http://localhost:8080/metrics`
+
+| Service | URL | Credentials |
+| :--- | :--- | :--- |
+| **Grafana Dashboards** | `http://localhost:3000` | `admin` / `admin` |
+| **IBM MQ Web Console** | `https://localhost:9443/ibmmq/console/` | `admin` / `passw0rd` |
+| **Prometheus Targets & Alerts** | `http://localhost:9091` | — |
+| **Golang Control & Metrics API** | `http://localhost:8080/metrics` | — |
