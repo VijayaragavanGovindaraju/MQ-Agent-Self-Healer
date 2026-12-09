@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.https://demolab.com" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3000&pause=1000&color=052ADA&center=true&vCenter=true&width=820&height=55&lines=IBM+MQ+Autonomous+SRE+%26+Self-Healing;Golang+Pharma+Load+%26+Chaos+Engineering;Prometheus+%2B+Grafana+%2B+Loki+Observability;LangGraph+%2B+Groq+AI+Auto-Heal+Agent" alt="Typing SVG" />
 
 <p>
   <img src="https://img.shields.io/badge/IBM_MQ-9.4_Advanced-052ADA?style=for-the-badge&logo=ibm&logoColor=white" alt="IBM MQ" />
